@@ -1,4 +1,4 @@
-const BUILD_REV = '3021126ef206'
+const BUILD_REV = 'dcb4a18b7dd2'
 const CACHE_NAME = `peppercorn-shell-${BUILD_REV}`
 const APP_ROOT = new URL('./', self.registration.scope)
 
