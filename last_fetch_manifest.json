@@ -1,797 +1,797 @@
 {
-  "fetched_at": "2026-11-03T14:53:33.655117+00:00",
+  "fetched_at": "2026-12-04T06:45:37.134916+00:00",
   "universe": "ALL",
   "companies": {
     "AAPL": {
       "cik": 320193,
       "sic": 3571,
-      "sec_sha256": "75a78f918313f3336823517d6c34908d23dd07f07e90e625c61e705e3bb6d27b",
-      "price_sha256": "eaeae184e47adb8e2f02537c1ee5eea481174ddbde7ad50ce8d344a486c9ff38",
-      "price_days": 3229
+      "sec_sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+      "price_sha256": "91e766a1215fd0eac626c4ca5f089a296ab874b5a102f78953dbf89ccc6d2135",
+      "price_days": 3250
     },
     "MSFT": {
       "cik": 789019,
       "sic": 7372,
       "sec_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
-      "price_sha256": "b88042b3e2cb40872c8cb7068959cbdfc3a19ede5139f2e19be8ed3f30753649",
-      "price_days": 3229
+      "price_sha256": "63896f05d3981e85faec080d1b4ae723cb62592123064298833d9a372a33c591",
+      "price_days": 3250
     },
     "NVDA": {
       "cik": 1045810,
       "sic": 3674,
       "sec_sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
-      "price_sha256": "627fc60ca4e21f68405ef96496efa75d94874d9a73a3101c50b3fd918c766159",
-      "price_days": 3229
+      "price_sha256": "cf9176701d8dd2b14e1d2e352fbc456529e464019f9a07bbf88b5c70d1c73d1a",
+      "price_days": 3250
     },
     "GOOGL": {
       "cik": 1652044,
       "sic": 7370,
-      "sec_sha256": "ec4a3095d634583925b5ea450db8a5ed974dc48f6f1b4f594022310bc78d4032",
-      "price_sha256": "e5a23ad4e6cf0a5947664ad72a6d79abee6e9254f8686392a3128b825c4a1b27",
-      "price_days": 3229
+      "sec_sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+      "price_sha256": "e2a9ea3b47b00c3671ed0365f4ac3b981c759a4a0cabe2cb7ae07f75598c23b9",
+      "price_days": 3250
     },
     "META": {
       "cik": 1326801,
       "sic": 7370,
-      "sec_sha256": "795995ed1013ebfc08ccb904ba40e16771e9ac28dbbbc40634346b6f6cbe074f",
-      "price_sha256": "1d7bc30d1a4f409b885c077efc991d95e0783d812437f066d4de5574f021662f",
-      "price_days": 3229
+      "sec_sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+      "price_sha256": "4bc8c48336394c2c300485caa799816aab5e1502a16e40d13cff9b504b39cb8d",
+      "price_days": 3250
     },
     "AMZN": {
       "cik": 1018724,
       "sic": 5961,
       "sec_sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
-      "price_sha256": "ed5e4e74a915ede8ac1cb5d366943bc11842bf7950383476bca1239d3265d161",
-      "price_days": 3229
+      "price_sha256": "2664926220298ed154822b78f1b5dff7f706655bc56e11fc350cc96a6d514b50",
+      "price_days": 3250
     },
     "ADBE": {
       "cik": 796343,
       "sic": 7372,
       "sec_sha256": "86a5689aa9aa7b0f9e95be21b48b0305376e014c8dbf3b8bb3b4b131f1b6a0c4",
-      "price_sha256": "5cd78d9f740c27ff23e74ed88b227a5a242c1c71326ec970d3d2a40164e42f75",
-      "price_days": 3229
+      "price_sha256": "c2eada851c102b0ebfcc53a4be612294d9e677c7c0c3eb2d92c624800d4428bc",
+      "price_days": 3250
     },
     "CRM": {
       "cik": 1108524,
       "sic": 7372,
-      "sec_sha256": "a89be8715e056f1cadffdcd9616676ec1949107233b11f430a8183f88ca4ae15",
-      "price_sha256": "db9c6238296716c03a1aea20a6c6a1d27436acadb4839b70550c9a8797773dba",
-      "price_days": 3229
+      "sec_sha256": "b3dcfe9190ea38765fe8752e5cf2a9727b1ee31e9586595521f09dde5fcc29e4",
+      "price_sha256": "8f56719dde7e9da8aee068e0ae4e948775f4aa4502d0ae284d1a54a8d47f7eb1",
+      "price_days": 3250
     },
     "NOW": {
       "cik": 1373715,
       "sic": 7372,
       "sec_sha256": "427e2a9a58b944b34e0c7bb9560fdb7183de326e4fa9d880b5957e3025a0687e",
-      "price_sha256": "17e3b308d0cdd7b025b39741a109dab546b5c669eef4e73f39fd1d0e583c7093",
-      "price_days": 3229
+      "price_sha256": "2330c5b589079e357feaa71d0692d8d1d6bfb9a45a0c55ff4b1466fa5ac15432",
+      "price_days": 3250
     },
     "ISRG": {
       "cik": 1035267,
       "sic": 3842,
-      "sec_sha256": "3419d6820891488e2d57eb100dd14e3a3cd21f7eae1564b8307540b2c91f5953",
-      "price_sha256": "8a75109cb770d28fd9dbffc36f4bc378d382eb6a4209fc53e0b7bd0f93bb0a8e",
-      "price_days": 3229
+      "sec_sha256": "d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d",
+      "price_sha256": "2a1f2c68d0146096a74a88aab3a62b99baf62c638d706aa69adcd7f6b83fe75e",
+      "price_days": 3250
     },
     "AVGO": {
       "cik": 1730168,
       "sic": 3674,
       "sec_sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf",
-      "price_sha256": "329cecbbf743ab06baddd718e85f5b43745ab217f1fcb10d407f593443c78d0b",
-      "price_days": 3229
+      "price_sha256": "dcdc76817c34fe9f87a2dbf669aea829b5b0c298880f937d3b07b646dfa2aa47",
+      "price_days": 3250
     },
     "NFLX": {
       "cik": 1065280,
       "sic": 7841,
       "sec_sha256": "fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61",
-      "price_sha256": "c200ef968e3f64dce82505ae4177a526a85155a2a679070e6adf2fe27b25f94b",
-      "price_days": 3229
+      "price_sha256": "0fb7f4af4f385b44e72b4e617fe763a449e324115708cef23e2b87433d670586",
+      "price_days": 3250
     },
     "ORCL": {
       "cik": 1341439,
       "sic": 7372,
-      "sec_sha256": "2ee4269be72f0f64658f0ae1481f3f79d44dd17f2553c59d0eb1fe68c3d469fc",
-      "price_sha256": "2e52bce4aca52548430577dddd7ad4f3b74b711941d59e68bbecffcf73007e18",
-      "price_days": 3229
+      "sec_sha256": "fe93b258bc0ba8f3076ddebb5d8bb91c46deaa1f7b06d2ff2e3eaed85fee8a63",
+      "price_sha256": "a3a63c4056067a0e5923bb4d0c21222d838c81ccdac92a620f15b7a0d2c57634",
+      "price_days": 3250
     },
     "CSCO": {
       "cik": 858877,
       "sic": 3576,
-      "sec_sha256": "69ccd0bc491edf4ef2191e8813ebc1766c0daf00c9e3d1aaa182d24b2e39e0df",
-      "price_sha256": "f210b9ee54400a9998fd704f6e38e69d96cfff925f290c9830956c63b7a8af7e",
-      "price_days": 3229
+      "sec_sha256": "b3d819b7b4a3677b36c3e3ee385d868aac6730501150dba541c542de17af7250",
+      "price_sha256": "9c8374e1d6fc09166fb34cd9364bafcf9735f5d1999806411453c39a3b101b85",
+      "price_days": 3250
     },
     "TXN": {
       "cik": 97476,
       "sic": 3674,
       "sec_sha256": "5ac0e3044f2368fe3dcce665440317bda9ce766feb27fd382e563593192ee80d",
-      "price_sha256": "89f40d048cbc656c2b3134ee9555551fe7771f925d9485903b59d83adc5f8c1e",
-      "price_days": 3229
+      "price_sha256": "204795c41c492ec56d1b8aa0640c9b4d136a953a7aff6ba87d35902c3bd9702c",
+      "price_days": 3250
     },
     "QCOM": {
       "cik": 804328,
       "sic": 3663,
-      "sec_sha256": "bb7a668b9d54074b397cd3ada697e4db1ab09a0f8fd7837ef83cf5345a9728f2",
-      "price_sha256": "701b1eaf7ad972e1615240479d05e3e052ff127f37d0435dcf2ac88e36050520",
-      "price_days": 3229
+      "sec_sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe",
+      "price_sha256": "c98e905b3ec73e4b48846f28683ae4f655c3f4c7adc87d2d22a0ebcff37896e8",
+      "price_days": 3250
     },
     "INTU": {
       "cik": 896878,
       "sic": 7372,
-      "sec_sha256": "456f89ae1757bb5a6ee0990f8b759e3d694222b0107c33ee4b163ee85a478d8a",
-      "price_sha256": "f38dc6348ebb34503f910a15503b7fd6557613a3a5a442a9122b37107de23bd0",
-      "price_days": 3229
+      "sec_sha256": "15b91e0ad3c1ed3fcf9b161bde1db511f93a8ca5fc4dfd1dcbb4488f22198886",
+      "price_sha256": "29df8ee284aeb5335e004e5bcf7e7544a8b030316e937601345e85a561bd6cc6",
+      "price_days": 3250
     },
     "ADI": {
       "cik": 6281,
       "sic": 3674,
-      "sec_sha256": "f468425da29412efbec29798ecd0f9cc719edd5766d734c5c3fc1092a3fe237c",
-      "price_sha256": "d9f82e529e8f75920fc6e32d6b58424c03bf5364b510ba83c8cb3a13a252d1fd",
-      "price_days": 3229
+      "sec_sha256": "79536334886d063310079ce5b7f391648060e9116e6051de10a3eeeba3609c56",
+      "price_sha256": "00ff5b54bc69cca173b6dbeffe4eb3463ac3f5cf17d7c0c85605f041a7974ea7",
+      "price_days": 3250
     },
     "ACN": {
       "cik": 1467373,
       "sic": 7389,
       "sec_sha256": "83258e85f0e5ef6d55fe62cb43365d5bb764c3eb0786f05c13c57becd99d5fd8",
-      "price_sha256": "0ae89d0afbe8cd941813d82c50c3f37de36984f86f8d0271ada7a4e4ecc3ba43",
-      "price_days": 3229
+      "price_sha256": "e704702ca00ddd196e74d7c5e47dbc2b06e6eab681cf7e130890ed88b3a2c7f9",
+      "price_days": 3250
     },
     "TMO": {
       "cik": 97745,
       "sic": 3829,
       "sec_sha256": "c1702c20855e7f135eaea324dd0f46468bcd51f5a4f6846cc3f62e36cc71cf69",
-      "price_sha256": "62c44d69f870f9ee115bf9fa5d5fc818bfd063c746e56be43d6f07dc6b2a4bbe",
-      "price_days": 3229
+      "price_sha256": "804da9dd8fb5a33263c9748767603ccd34066aaae4cc5a0512646489994e569f",
+      "price_days": 3250
     },
     "DHR": {
       "cik": 313616,
       "sic": 3823,
       "sec_sha256": "490c60712f8b9aafe5ad232e8d053a26205b5517f8f4679432503f7768574efb",
-      "price_sha256": "0b644061ed66502689140792503f562a93b455c911736053ff1c128bdb935c60",
-      "price_days": 3229
+      "price_sha256": "24bca39d025f426f964cebdaada0421639dd0a43ce9bab11089cdd928fbe0d6d",
+      "price_days": 3250
     },
     "SYK": {
       "cik": 310764,
       "sic": 3841,
-      "sec_sha256": "6cfb04516806667a8b2d681d80f19cff79b5cc687c5410c7330e5baf3cd7cbdf",
-      "price_sha256": "01004a9b9aaeac77e3fc0fbd9fc7d8a75dbe03e7949d6b3845fb118b8c7ef1e8",
-      "price_days": 3229
+      "sec_sha256": "2ff28133788bce8e3978865aae39c56b504011bb3b9cff99bd1fa98d9330f34e",
+      "price_sha256": "0a16f20fc23436d9cb75ede1bdd7997ca610f33e485423da140d19ba4df675f4",
+      "price_days": 3250
     },
     "ZTS": {
       "cik": 1555280,
       "sic": 2834,
-      "sec_sha256": "b07a62edd0c62eecc2fb932a17063b7f406b6355ca6ec9a658407a39c1b87445",
-      "price_sha256": "3a0092836ffbe921e107ad648117fd4183ef22cb4f03a213a316d286326572a5",
-      "price_days": 3229
+      "sec_sha256": "fa87cafa44b96542d8061589094bc996446f7bd26bdf86c98ef75b2bec4f70c1",
+      "price_sha256": "b8834bccd229f6f905645cc0241cf1655dafa7f6683baff529a27ef60e1226e8",
+      "price_days": 3250
     },
     "AMGN": {
       "cik": 318154,
       "sic": 2836,
-      "sec_sha256": "fdf5906752dbed7151b14f5e765db25e75393cedef4a2582d976623b49e2e4c7",
-      "price_sha256": "2aba98ca4e5577e38bb3375fa931ac9544524b705ae69dded7ee767f37ec9f67",
-      "price_days": 3229
+      "sec_sha256": "fc0346d9b99fb7e42d6d7a4c1f2c674c89a41002ee7c7bc3656e980b3d8d0c75",
+      "price_sha256": "f7370d9958521729a6789ff0c26e75f3279b313d334e07b60cf3715dc3fc65f4",
+      "price_days": 3250
     },
     "GILD": {
       "cik": 882095,
       "sic": 2836,
       "sec_sha256": "1c6c241ddb137215b2d1c2496e64895b3287ae59ae2fe963cf4fa725d0856e3d",
-      "price_sha256": "2ecb157d58d29f76ce1625c9c63dbb8f255510e9b8b7ffad81fbe62ea65fdea0",
-      "price_days": 3229
+      "price_sha256": "46b053da62a3aee49934e180646fe32982d1db6861ca6907fef1701fce02d0f7",
+      "price_days": 3250
     },
     "BSX": {
       "cik": 885725,
       "sic": 3841,
-      "sec_sha256": "4e2975ef764f80a328e119f48ecb517fc804233c0b11264f2154d2f645d0bdfe",
-      "price_sha256": "795ccf4c4973a396d807c794179d57b1060f3d94ab8cde5dbd2f96e7d74e7af0",
-      "price_days": 3229
+      "sec_sha256": "db60d53053b1712fa075531108fd8dd74e303c21960775db7f4908a4deb5393e",
+      "price_sha256": "75c438bec12412cd5e8a9c7c0f1a8b86e15203eb4689fb881bf092490481860f",
+      "price_days": 3250
     },
     "MDT": {
       "cik": 1613103,
       "sic": 3845,
-      "sec_sha256": "38fb8ec4139e6db2fa9bcd6cce1c3de5d9fcb3838ad9a63a2e3c74a7afc79b27",
-      "price_sha256": "bc2dc0d4d7f55528ab2f27a5e5a780374a2694ef674dc316a6832b944e3d9010",
-      "price_days": 3229
+      "sec_sha256": "87e2fbd1578b7a4558bc13b580d4e22603bc8c52cf4807ff7cefddd3ca3a4619",
+      "price_sha256": "b91a5393a495e2b3ecf906e26e97787ed7f52a91e6df1020d08108f9f4dc2cc7",
+      "price_days": 3250
     },
     "EW": {
       "cik": 1099800,
       "sic": 3842,
-      "sec_sha256": "5e8f751fbec9a0a1ff653c4d2070ea46d6cde3f7ccf35f9c1d7367a126bc76c1",
-      "price_sha256": "216d77cb6401348a9096df84820e12469476f9e8ce0f5cf7eae118c8b8d76a3b",
-      "price_days": 3229
+      "sec_sha256": "e195d299388898d8dbc3b66bce5b16ff07cad4f2b35b2858b36e508af640e025",
+      "price_sha256": "7d3b8768d141674474729a45fb22815c68702ba6f9ec9da837c67b72edd63df3",
+      "price_days": 3250
     },
     "IDXX": {
       "cik": 874716,
       "sic": 2835,
       "sec_sha256": "7744c87025441e0703b0778d4f80a6690661522e03fd5a0cb7b4f9347dae3ce1",
-      "price_sha256": "46f4185712da0fbfb5440a9740e9f220316b9d9a14808c7b68c416280db3b9e8",
-      "price_days": 3229
+      "price_sha256": "ff1e136432e06a995e19067ff5e01e9fc97567ae963d3ad2b4cd9f019aae65cc",
+      "price_days": 3250
     },
     "CMG": {
       "cik": 1058090,
       "sic": 5812,
       "sec_sha256": "f5fd6d411e43d180a358ef5dd9f380bc7d224dd2c7e03e54609e3f3eed7a80b4",
-      "price_sha256": "3cb7d6cdb907704d41eeeea540e2abd770a10fb5b8b305488d5c6664926e8d6e",
-      "price_days": 3229
+      "price_sha256": "edf1b3125e69697fbee71441db804e139607f208e3870fc9ab01ac78764ae6f8",
+      "price_days": 3250
     },
     "BKNG": {
       "cik": 1075531,
       "sic": 4700,
-      "sec_sha256": "e4f4e13340718de01f6c966cc4c4ab09f037826023b7f20b9e969eb3ef7cb76c",
-      "price_sha256": "a3c78cab471c52dc1c54b8943ce03b337632c2e54f3abb2fad12339b20ef6db3",
-      "price_days": 3229
+      "sec_sha256": "1206610ebae819504bc302b900be11414aeedcd065a313b1140b71183f37b742",
+      "price_sha256": "375f3dc4e43d55503899e18aa54ff1413aa03461f5f4f3c9af8975c4ab63dda6",
+      "price_days": 3250
     },
     "ADP": {
       "cik": 8670,
       "sic": 7374,
       "sec_sha256": "07750ac1435f5c4569011de779d0c4e42bd293b9355eba6b28d62fac77c68a6d",
-      "price_sha256": "a568b416a5c4c15335f7a4d5ecade9859a52e8b6ad4f15178ffd79be37112ada",
-      "price_days": 3229
+      "price_sha256": "b81f6980343733224643161b371e6fbac2940b1726bb1cc3a0bfdf87b1f9e64b",
+      "price_days": 3250
     },
     "PAYX": {
       "cik": 723531,
       "sic": 8700,
       "sec_sha256": "c14cf3666260c537a546e8e471039bf0b28c1cf9200eb2a1365668647b8c8328",
-      "price_sha256": "3b3bcc093d676c71dfe279825a0f8076595a4d2d91f96024b215ab2309a51776",
-      "price_days": 3229
+      "price_sha256": "572fa69fcb3dfd0a011ffddc07b44e915cc099188141aab268da2b0d2283aa2b",
+      "price_days": 3250
     },
     "V": {
       "cik": 1403161,
       "sic": 7389,
-      "sec_sha256": "df3caf7c5667296569fc3074ce2ff13629c9a555184a06c5ea9925b43e63971d",
-      "price_sha256": "da4b3e5ce3c968c9366b4cb45beaed3863a9ab7e0bfd97d3a482cd3de1280700",
-      "price_days": 3229
+      "sec_sha256": "ac85fe9b07ad93c9794908d5537c5ebe2f3551af882c3b84fba87bd1b0d76023",
+      "price_sha256": "ce6ad07a06c040945f08a773c60070931bc86f4eaa2b2d1392edfb3a50c1f0a9",
+      "price_days": 3250
     },
     "MA": {
       "cik": 1141391,
       "sic": 7389,
       "sec_sha256": "eec2f64179fe268380a6f9f4b5e3da53a9c1c5adb988aa31cc40c8372c0d8899",
-      "price_sha256": "68fd121f8541b240b69a4d23f87efff7825eb9d7ed77fb637c25623264b7537a",
-      "price_days": 3229
+      "price_sha256": "dd7d250d16c77eabe9f4dead4931d4b116be614a1872ff44bb883b4767c974ca",
+      "price_days": 3250
     },
     "KO": {
       "cik": 21344,
       "sic": 2080,
       "sec_sha256": "87a4173fcd3d662d18d19e0e885095aa5e3812b74c54d1ee55808ff1540a8081",
-      "price_sha256": "720d3508d6d929af9cf84e0160d751f470debfe773b05fc8ccc37a3b0b3c150f",
-      "price_days": 3229
+      "price_sha256": "f629aa0cac0cd03faa29c4f177e3298bcae85df4ea78c1ad1cce66a2d1599423",
+      "price_days": 3250
     },
     "PG": {
       "cik": 80424,
       "sic": 2840,
       "sec_sha256": "c6ae61e012a2b4aadeaa49400847842dd637a4a4a03cbdf4dfff27dffd78f8d1",
-      "price_sha256": "771bc52010174b912b07425cc06faa2b40c633d1558fecc8b86756afe283024e",
-      "price_days": 3229
+      "price_sha256": "ca8427209be11fc12dff7963db60d14727c364a47a90e7b9be69ed5710eaf999",
+      "price_days": 3250
     },
     "PEP": {
       "cik": 77476,
       "sic": 2080,
-      "sec_sha256": "4a734cc934f3cf9f129fc15657589d4c6c82138f1bd889023c11170d97990d8d",
-      "price_sha256": "ef359df8b2b2228bb4903b9470336273cbffb87f14a8752fff1ac1c6b25fb208",
-      "price_days": 3229
+      "sec_sha256": "a764921d09591614e55f734fd3e5f3532319c68fab9d691c61c17fc03b8a396b",
+      "price_sha256": "44936ddcd7bce9599582532caa80793d766fef7bf9a36d34d62e91bd5e7fdf37",
+      "price_days": 3250
     },
     "JNJ": {
       "cik": 200406,
       "sic": 2834,
       "sec_sha256": "9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7",
-      "price_sha256": "4d9a2927463a8e350b509703d96296e3f1577be1161973f4c6e26b7a05b532f3",
-      "price_days": 3229
+      "price_sha256": "1dd26382de4d862adec261474ef1e687d677b21634bc76e22722a086eb9284ac",
+      "price_days": 3250
     },
     "MCD": {
       "cik": 63908,
       "sic": 5812,
-      "sec_sha256": "0394e814d75510be107679b026e2df6e5d02d4f2029166911aa4924f9556681f",
-      "price_sha256": "c4a4ed0b1053c549873afa2406ce39d5abdca2b65688ae4fcc255f9633e56d3e",
-      "price_days": 3229
+      "sec_sha256": "426688e51562a0bf08a4ede782fbaa7ff97eed5c18477bcffab165b3d5743359",
+      "price_sha256": "ad00573e1617c1a0e6d837df4e8b5bbba2b336f32424d5259ea6f6295df75ebe",
+      "price_days": 3250
     },
     "COST": {
       "cik": 909832,
       "sic": 5331,
       "sec_sha256": "b675ced201b27ede2b0d26ca6fd873befe96a1afa9679339a2d0b964187dcdff",
-      "price_sha256": "00500d2387aa4c6d04058d07253dff12a8d5096fd0854c89c041936eb3e97484",
-      "price_days": 3229
+      "price_sha256": "677c7cab0299325f9f43fa3a45a142626de73f42d29c4d9c5aed3cfeea765d58",
+      "price_days": 3250
     },
     "WMT": {
       "cik": 104169,
       "sic": 5331,
-      "sec_sha256": "49330f98609f70fcef4054edc90bc811398a58c4bf26dc0b218d607967a8dbe4",
-      "price_sha256": "4dda0321a5053a6a4ff769712dc6b185583648919982fff52fd0534956d3bfbe",
-      "price_days": 3229
+      "sec_sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b",
+      "price_sha256": "56170bf8fd7d5a090fc3c81c2671fa6bbcc7227b3eb3329cafe5a02ce484f14f",
+      "price_days": 3250
     },
     "HD": {
       "cik": 354950,
       "sic": 5211,
-      "sec_sha256": "aaf03befa1695d87ce1252bc08ca278b65be63782e46dc0b2858aab7a32c1be2",
-      "price_sha256": "a2fbeb4db958d4247d25333cd64ceab339c57d76cc52a190e00646d60c9e0133",
-      "price_days": 3229
+      "sec_sha256": "0aa535de219a99716dc9bdcf2d26a28598ef883137f770741042ded520bd546c",
+      "price_sha256": "484a1b63ddc0792a2117e49a828a93dfeb87199662254440cfeacad0a0641971",
+      "price_days": 3250
     },
     "UNH": {
       "cik": 731766,
       "sic": 6324,
-      "sec_sha256": "6c9dff59732b7c597542b2d5eadaae0313ca0de03defdba2c00203e693632d76",
-      "price_sha256": "2f2720c808263ceb2c68bf0438014e1471fbdae73ae690381e3a88bd4c43f03a",
-      "price_days": 3229
+      "sec_sha256": "d75b31039d2282ac4c9725f96571a0acab3742ca8a34c034f625adaabdebe63b",
+      "price_sha256": "d97877f9a4645c374e3564c09eb973bda6bf0410cedd03107443a39f535bd168",
+      "price_days": 3250
     },
     "ABT": {
       "cik": 1800,
       "sic": 2834,
-      "sec_sha256": "5d751f73769f5c0a1f9bee0de16cb39d8961cf3f1ebb5558d555bb2678afb4ff",
-      "price_sha256": "a45468bb0bb1e1cc140fb4b1bcade8d82514fc3c1efe08ad463baba12adef8f8",
-      "price_days": 3229
+      "sec_sha256": "07c6a6a73334630e83560b643ca9721fbf092ef2c843cb8fb0d449ffb8bfacf8",
+      "price_sha256": "0f7fdb195ee460310aea161d8516b261eccbed80501d6ed483058bbefdf011bd",
+      "price_days": 3250
     },
     "LOW": {
       "cik": 60667,
       "sic": 5211,
-      "sec_sha256": "7912551d61433f5e7e863ac602ebf24ee1484699e10aa556534f0055fff2ea7d",
-      "price_sha256": "2374b8919c39c785c24b78ccb77b34ba518c1bcda35ff4542af23832b7661ddc",
-      "price_days": 3229
+      "sec_sha256": "728985d8461419111c2bb51a7092f1c3e858910a505eee0f37ed4e2b857e5da2",
+      "price_sha256": "49cb4a41b12521026a51aff23a3ca5a41e06e2cf1e779496167a3864c804fd10",
+      "price_days": 3250
     },
     "TGT": {
       "cik": 27419,
       "sic": 5331,
-      "sec_sha256": "eb15a2cd524e99ff27675db78840d039ec4a68b9cc2dcb10accbcb299933a487",
-      "price_sha256": "56dfd0aa08c8c5d66434f1fc4b7c3cdee960f3de366351376ac5abd4984369fe",
-      "price_days": 3229
+      "sec_sha256": "d95c8313e8b4cd5355b753a1075c2831b3fe213abb307daff05fccabff7d879b",
+      "price_sha256": "85af7cffd857ac43bbf48ae3e472556bc6f3a6bf06fcbf04524dcd068cd18d7f",
+      "price_days": 3250
     },
     "SBUX": {
       "cik": 829224,
       "sic": 5810,
-      "sec_sha256": "2488674b57020c5281665b0ff271a29da71da64a2c9fa66bec6a9118772970bb",
-      "price_sha256": "3b612b602031350be5b7bf706952dde194ea1221b1856f0a69ef9c5c7424d6a0",
-      "price_days": 3229
+      "sec_sha256": "0deec882c9ad1727f308f0279acd19cbfa52669bb724fdcd1ce75d970d67015e",
+      "price_sha256": "db3b84210238da44df68c12c682118d7cf1adc0d3c1c0edf24768d556b1c078c",
+      "price_days": 3250
     },
     "CL": {
       "cik": 21665,
       "sic": 2844,
       "sec_sha256": "334b53709b5e5d67c058029e4f6c27a8a6395c46b4e707b248e1f5b0b8fb49b2",
-      "price_sha256": "876954ae98b6652503297a80c99c10288ebd8deb901fa65ab73c3f8e80b5e5a2",
-      "price_days": 3229
+      "price_sha256": "03ec92898c6e86ad46ce51fd07176353b85ecf7e13c79e89e722b7ae9cd81a08",
+      "price_days": 3250
     },
     "KMB": {
       "cik": 55785,
       "sic": 2670,
-      "sec_sha256": "0f2aca44d12367704193726b082595c5345a22c0df75bf3182eb26cb2f72596c",
-      "price_sha256": "80026995ceb23ab8ab1fb940dd12c6411a81b092b10341dd075ffcb978dc7429",
-      "price_days": 3229
+      "sec_sha256": "1017f427c12ec6bab41cfa7a0ca09c7b47af1410aae13397a649b394109f2686",
+      "price_sha256": "1c62c9e5bfbc3e29d971de8fc03a451d5e1daf12eff7601e76f66bd9914944f7",
+      "price_days": 3250
     },
     "GIS": {
       "cik": 40704,
       "sic": 2040,
       "sec_sha256": "3dd0552f7e909fcef40d3d99b413e9fa360fd1110ebbce0ce507ed71e611aeda",
-      "price_sha256": "338a3faa9eaff7ce0dcb5215c9b36b6ff59a931e1d19b049063c0de1988dc87e",
-      "price_days": 3229
+      "price_sha256": "8ce84806d9eb80d1c9426f2d3e9c4c1ac0808b73b843d925935cf513581c7441",
+      "price_days": 3250
     },
     "HSY": {
       "cik": 47111,
       "sic": 2060,
       "sec_sha256": "eda9c4b82fe8dfa45bce49e7c37d28940fd5f7496cfb8b37e3e6bb93ca61f9e3",
-      "price_sha256": "43d604e10c8a5e1f9922759168d2f36dff93029d0fa048f1e0dac7d9cf8227ac",
-      "price_days": 3229
+      "price_sha256": "8b0881edba55a49a6c5e826ec32bbc7e6b36252068a78829decf21aeef5809bf",
+      "price_days": 3250
     },
     "MDLZ": {
       "cik": 1103982,
       "sic": 2000,
       "sec_sha256": "5b1da475f3941c1bd5d2c07d1909f0d73a3b83d06bd5546cb0541c0cadf53a4b",
-      "price_sha256": "786555b8cc7f54f4bb9cc57f05b9c6c87899bd7619251a9083dfa4b918ad9d48",
-      "price_days": 3229
+      "price_sha256": "0097ffac1199027123b61c303c892cc0a7e0a5a5f3c2eeb523477dc8504f3124",
+      "price_days": 3250
     },
     "YUM": {
       "cik": 1041061,
       "sic": 5812,
-      "sec_sha256": "5562a1496decb21dc8129dff0af281d50da52344a638def297e879eda6f35bf9",
-      "price_sha256": "2ada330fa65a2d171375923dfa3164d8eeff587e1d752f3f4bc84be0a1bd80c3",
-      "price_days": 3229
+      "sec_sha256": "386d743b02f52d3e9ba688b192f67b16a1bda3b2105876fffb957e4c59bc8dee",
+      "price_sha256": "e2a3540771e075f8cf896a3886325098b181521a59c0d5dfecc30ac7fd7e361b",
+      "price_days": 3250
     },
     "TJX": {
       "cik": 109198,
       "sic": 5651,
-      "sec_sha256": "1b8f7be3fed954f682ae56ebe9c56a245f4df3640b92181a2d44d6e086a4905b",
-      "price_sha256": "66254cdbe9290479880328c736e1607f768db9a6122e0339feedbebb6b85f35d",
-      "price_days": 3229
+      "sec_sha256": "1eabbb0bafa52957d9fca626970501dbbe5a2b663fec8b10de72cfa76e872e1d",
+      "price_sha256": "e3924facc03666d1b526e1b9a988898373e74f54a0ab46be4618abf4ef313553",
+      "price_days": 3250
     },
     "ROST": {
       "cik": 745732,
       "sic": 5651,
       "sec_sha256": "6310bb034c7b7b228799f757b5117d1e6a173af3ff6304b656e851f492ccfaf9",
-      "price_sha256": "3cd590162fa177b0d14b7032d4148835dc1d9773eb9ce5aaebbe1779a6e7213a",
-      "price_days": 3229
+      "price_sha256": "5ba2882edd4f1a62156c69c48d35f8e3ad88548f10f687d6b5420cc1a8d712bf",
+      "price_days": 3250
     },
     "CLX": {
       "cik": 21076,
       "sic": 2842,
       "sec_sha256": "f9b61f8b3fed2f3b2a75c062d778ff639e9a9467fbd186d3c1bf3d23d90ce5ce",
-      "price_sha256": "f3dabac90f15cf4e191090efe2738e5f3fade095e5c397dc70788ec21aca7794",
-      "price_days": 3229
+      "price_sha256": "6486a67e3fee6e3435433356183c61e33d908a4a4fed1dc8dbfbdc036966d97d",
+      "price_days": 3250
     },
     "HON": {
       "cik": 773840,
       "sic": 3724,
       "sec_sha256": "ef98dc309c39aebcf0b47b11a618b20d812b226b0c709bc4ef7f838e803aab68",
-      "price_sha256": "8f873e87a93e58905cac5972ff30b813d645795049105e3d15a4db04995ac54a",
-      "price_days": 3229
+      "price_sha256": "d012ede199f7ae5773322d1495a24e6c88e29c60b9105d8067cae1387488dc85",
+      "price_days": 3250
     },
     "UNP": {
       "cik": 100885,
       "sic": 4011,
       "sec_sha256": "0ad87b2eccbaeb0c2685e9aa7de2d79142b3885986a3a94ee64de2e3eb1b5d6f",
-      "price_sha256": "2a7c81ed6e4dad2e7120c2f5a9454bc50d1a4b124b394a75e0c80519d25438d1",
-      "price_days": 3229
+      "price_sha256": "b3843106900f9219075c4830303f3cd1f9aab7a6b5f3ac037738bc8a62b76b32",
+      "price_days": 3250
     },
     "UPS": {
       "cik": 1090727,
       "sic": 4210,
-      "sec_sha256": "19a5c39708df843df0ecefb17c8a53b8920ee8e43f64d0572b5dac0c167da90d",
-      "price_sha256": "f53e04e25c0bd05414351c14c199503e5b1d1f2568ae494738c9b1ec87deed67",
-      "price_days": 3229
+      "sec_sha256": "fae9ab510b51d90a294d7a1e769c35012ef39127d87ecd36ed99ea60146dce1e",
+      "price_sha256": "f4e9917a728d935f7175a56e60dae9ac1526d64ffce9bf3a3b3ce65b0af4027d",
+      "price_days": 3250
     },
     "LMT": {
       "cik": 936468,
       "sic": 3760,
       "sec_sha256": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5",
-      "price_sha256": "5866aa93096ef0530466a7e1cdaaf59e616e7b997aa59f2372293d2b29275c5f",
-      "price_days": 3229
+      "price_sha256": "0f733fabe6850f7fa931432401e3971857dd5f1e884a40fc04a79327824568fd",
+      "price_days": 3250
     },
     "GD": {
       "cik": 40533,
       "sic": 3730,
       "sec_sha256": "83cb3ecff7ec6855f24d2198a1ae9e4e4963bf61c4d6af223a88db413eb15afa",
-      "price_sha256": "bace98265fbb3b246305735cd786ef08b50f258154f8bf0f2834175293c6b38e",
-      "price_days": 3229
+      "price_sha256": "14c38d79713f131ef4ca56d56d799731531c9fea0dd56e05e53d8df19cda861a",
+      "price_days": 3250
     },
     "NOC": {
       "cik": 1133421,
       "sic": 3812,
       "sec_sha256": "4b2d23018cc5e052fe2453ec6c8607d0bf198997ee6a77cf1fd7eaf4b361cd2f",
-      "price_sha256": "3f90efcb79d27606867b82476cb59e559f46d6ce60ad6b62df11cae857b70078",
-      "price_days": 3229
+      "price_sha256": "988596656d241b49af25a2992929f946e882cb6c896722903601cb432452a41c",
+      "price_days": 3250
     },
     "ITW": {
       "cik": 49826,
       "sic": 3560,
       "sec_sha256": "849bbcb9ef5868b505ee92e7e87e427eced4fced4dbb4db6d931fc507a581833",
-      "price_sha256": "f664d5058a0e4adfb6d2a0081ad7cbaf1aac05195f41551fb51e85bbb1013eab",
-      "price_days": 3229
+      "price_sha256": "6275c803c2943fb6433618eb037e40c1c9f4c8df3a7f269ddc24632bbd775ff8",
+      "price_days": 3250
     },
     "EMR": {
       "cik": 32604,
       "sic": 3600,
-      "sec_sha256": "195bcbf29fba4dfc4715c44e24c71f9da3bbca9c4d04f1166fd3a9ec661df27b",
-      "price_sha256": "7b8ac49b58224a8a000b9ac167f9d980916fe1315d85ae0865b1e7a80928cce1",
-      "price_days": 3229
+      "sec_sha256": "516aba0bb970685d2b11a13bf25f08e6f6929fb4c7df421b74f6a2239dda51f5",
+      "price_sha256": "6b9c810e53ba496d935aefe5bed34f56e9bd5e89e7ebb7049850b2c4f91f8eda",
+      "price_days": 3250
     },
     "CSX": {
       "cik": 277948,
       "sic": 4011,
       "sec_sha256": "59e87be010209bd73b7ca64b02c3be02b607eafd0b899c4fc33f733c308fabfa",
-      "price_sha256": "a18679fc3fe140fe1e69d9b3c2ad5d0fcb48326d4b8000718c36d633b41000fc",
-      "price_days": 3229
+      "price_sha256": "db9e176242a817aae361c84806165d385f96dcaa704a788de9c35b0cec82f902",
+      "price_days": 3250
     },
     "NSC": {
       "cik": 702165,
       "sic": 4011,
       "sec_sha256": "1e39cce9e1272a8703da3a11c2df8133f844bedd381ae72257d2f6aef6934c8c",
-      "price_sha256": "8fb19646813e126cd4fd9122e95854a99088cae4a9830aeb2d9bc94161902914",
-      "price_days": 3229
+      "price_sha256": "bebb27695909f6477bc237ad75494f49c2f7572b112dd3a60b8c3875bce58aea",
+      "price_days": 3250
     },
     "WM": {
       "cik": 823768,
       "sic": 4953,
       "sec_sha256": "f1319453df01c540de4ef887d12cc466fe215a75ba581da2c8020c2ef3586aa2",
-      "price_sha256": "a66ba627dcc57b43a9e95c390c11a320177428b735e346e5dda898f5810b9055",
-      "price_days": 3229
+      "price_sha256": "6e4aaee4ac873404ff8c4958556c61e0f3ec70f50f52101425600f61f6c799cb",
+      "price_days": 3250
     },
     "SHW": {
       "cik": 89800,
       "sic": 5200,
       "sec_sha256": "736f5bac1390cbeee698eeb7d7dd6bd7037470e5e8ce88a9c70cb0370bf04e5a",
-      "price_sha256": "bacb440bf5286304f31caef58ec48ade12ab9de59725e4676e79a4584f4b3f40",
-      "price_days": 3229
+      "price_sha256": "8122c3b274e1e16c5d3863eed7c0693c349479d0204a01611319808f05ccafe5",
+      "price_days": 3250
     },
     "APD": {
       "cik": 2969,
       "sic": 2810,
-      "sec_sha256": "b950a51ccd6520b9874e8452b9be9d2a43736bf24b7ea2413c44d34cf72a623a",
-      "price_sha256": "4773077aee68f8068ce749160124aa0ce3fa6eca3b9e6cf53d9bdecccf9515b5",
-      "price_days": 3229
+      "sec_sha256": "ad9c3f3a3496ab24ada1be40adbc5bdab770fce772efaf0dd98125924597e000",
+      "price_sha256": "094afdf0c179e76d18ccb2479a1ab1e7ecb81a3bc176f7c37482f99403d5b96c",
+      "price_days": 3250
     },
     "MU": {
       "cik": 723125,
       "sic": 3674,
-      "sec_sha256": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf",
-      "price_sha256": "08a582bbd261d17b1a470bf8d15cdd8f6dd0f29143843745b00b5f7eb1f6788d",
-      "price_days": 3229
+      "sec_sha256": "56d14301d93e62b0bef324765be8c70ac7519413b0ba005836886532ceb2aa5f",
+      "price_sha256": "fb77852a0a44aee351949a1cec1256575f0d59b264239f2d940fcf2301b090df",
+      "price_days": 3250
     },
     "INTC": {
       "cik": 50863,
       "sic": 3674,
       "sec_sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
-      "price_sha256": "eefcfa9012a9c271fa7da227a649f1b749aa3277429bfb87153495110aa20672",
-      "price_days": 3229
+      "price_sha256": "fcb468c04cfaa58711a2bce106711c2d1d7d2c5f9ee6b06cc4e01edf847db7cf",
+      "price_days": 3250
     },
     "CAT": {
       "cik": 18230,
       "sic": 3531,
-      "sec_sha256": "01ddc6ffa741f0a7da440e2949b2ed19cec14fab35435a398e3f3d0100019715",
-      "price_sha256": "1f6188d372ea6952cab4f1e24eee6cc7ab16a376dba12264302be412f74ddeaf",
-      "price_days": 3229
+      "sec_sha256": "0fe50d57bf90ee91f2997ca309353b4b86c2adc192ba9c469623ea7c2f52cfb7",
+      "price_sha256": "b4d96dc0e99757314ab8e67e3b60d6fba3634b711d39a11fc8f889d33c6a693b",
+      "price_days": 3250
     },
     "DE": {
       "cik": 315189,
       "sic": 3523,
       "sec_sha256": "b845478ca3e2c2a83471cfb92524b33d83ec47fd3c1c68614f3f2487f1606b6c",
-      "price_sha256": "5bf54ef102c821fdd11edda95c52c013798ee98042ad426140255d36660b002e",
-      "price_days": 3229
+      "price_sha256": "c552bf3dff59aa1e547c5b0785cbcd25ea9cc1136888bbd18dc2e2d4c2f55f6b",
+      "price_days": 3250
     },
     "DOW": {
       "cik": 1751788,
       "sic": 2821,
       "sec_sha256": "1c64351d4eafc2c9595fbef8317df11583f0fb0271763186cf6eb1f2ce92195f",
-      "price_sha256": "d6a8fbedfb0c81c0c8c6033c4725bacf3ea66577ad1f428ba37ec4d36b382c74",
-      "price_days": 1918
+      "price_sha256": "ca591bf736db7c49d7856b0daed308e09848a0c65dadebe7ae27ee26481647c6",
+      "price_days": 1939
     },
     "NUE": {
       "cik": 73309,
       "sic": 3312,
-      "sec_sha256": "9265f148393edf83f2797761e24c52bc061277a636d7df476b888ffaf6c74f3a",
-      "price_sha256": "e1e0ee442d9b634fc2f00e62de89edccfbf793a0b9f91387a25871e5aa6e9508",
-      "price_days": 3229
+      "sec_sha256": "7a8ed4a66082eb2d497764f546f99a4ce5238e6d6155508da84d359dd0f6113e",
+      "price_sha256": "b3e0cd2dfb4094af984f04f85db0d4c8c1710274d1821056eddfcd0f7d2769d6",
+      "price_days": 3250
     },
     "FCX": {
       "cik": 831259,
       "sic": 1000,
-      "sec_sha256": "9e88803b7e6f52764f09394cef2c020aa7f8fa50a494c551471a448c1c943d11",
-      "price_sha256": "f7fef0a087e2c8262aa219111bc576953ac89a35429f9f4d435e8159048a0a5c",
-      "price_days": 3229
+      "sec_sha256": "f05706467b417185e1d3642922d33ecdfc84f6feda5c69fecb3ac1e84b436bb6",
+      "price_sha256": "96482d632e5ca7d78eb34b399804c989e87010a893d79b99951ad62477877889",
+      "price_days": 3250
     },
     "XOM": {
       "cik": 34088,
       "sic": 2911,
       "sec_sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8",
-      "price_sha256": "801b109075c32c0a8daa30a22b7ab109c89a6ed9732a7494ea7a6614e9c9b9fa",
-      "price_days": 3229
+      "price_sha256": "2628587a5b5351e2005b5785bc4d75b8cf4b8dee9ba15436e9f1eddde52c7f42",
+      "price_days": 3250
     },
     "CVX": {
       "cik": 93410,
       "sic": 2911,
-      "sec_sha256": "c09b160603412cb45acf1bb9bf3732e531dedfb548afa0e275fd8aefd7ab397e",
-      "price_sha256": "0cee1a2476d0b3a897de9601e3868806fed88d76fcaa61564902384442004353",
-      "price_days": 3229
+      "sec_sha256": "43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336",
+      "price_sha256": "7627ca7919589cf42057c2117ff2fc086939de0c17dd3db6073f068fd5ae7dac",
+      "price_days": 3250
     },
     "F": {
       "cik": 37996,
       "sic": 3711,
       "sec_sha256": "a572be781d554ea39f47c7b478d31b137f91b87d769f044ce2cb922ac7d36189",
-      "price_sha256": "d92c1e4221ab01eb34404a434b6a6a8694ff5547bf94f91473d4a57b8903d5df",
-      "price_days": 3229
+      "price_sha256": "c292f706f91eb3df033f584ca67fb1afbb59f20eb2a3e8ab8343452cdefa33c0",
+      "price_days": 3250
     },
     "GM": {
       "cik": 1467858,
       "sic": 3711,
       "sec_sha256": "e62161d8f058c3b37c42fd90f779e6bf9945a54c71e384e3e6a3ddab68fc6c49",
-      "price_sha256": "8b0850d0143eb32c26a676dd6612f9ad21e7f697cf0996836429dcd5a35d4295",
-      "price_days": 3229
+      "price_sha256": "2db74ea17c0a533b9f4c6aed3b2fb4a91af5dda7b0fd5a2f9f575a2ba40a4537",
+      "price_days": 3250
     },
     "AMAT": {
       "cik": 6951,
       "sic": 3674,
       "sec_sha256": "65ecfedd5bfd3768d30286b52badee080c655cc8d1077524bdb6ca8928380fa7",
-      "price_sha256": "ade2214eebb6477432ed9bff8b0337656460a5ec233e7ee8b991189fcf72f88c",
-      "price_days": 3229
+      "price_sha256": "170cf784e7c27d69b3cd872cabc1323e1d46b6900669c09b26c796bc61d18fde",
+      "price_days": 3250
     },
     "LRCX": {
       "cik": 707549,
       "sic": 3559,
       "sec_sha256": "46289dd93caeb9cf61ad8a0884f51999549c8179f17ad7b0ef9bdadfe9aff626",
-      "price_sha256": "202740bd2ae36176a531f91a1c45f7e30139cc5d1675e68a6c1462131f8ede64",
-      "price_days": 3229
+      "price_sha256": "7f1c5e603f78a6b0b258dde52dde06fd3648c855ba8880f63188fd83d8755e5c",
+      "price_days": 3250
     },
     "KLAC": {
       "cik": 319201,
       "sic": 3827,
-      "sec_sha256": "a79d64d8d151a8fc5256b5df1993c6ad7055a26b6ec93a5565ab9e76a9e43e1f",
-      "price_sha256": "cbeeb73ff740a8c2ff8bff7dabdf7a86df554fe82ba717c1b274e43e1f1b7a5e",
-      "price_days": 3229
+      "sec_sha256": "8ea6c6f7736584ef70736dfcaea371bcad8d442708a590ad93332f13cff9125f",
+      "price_sha256": "c34aa5340df45e2d104dca6f8c05d00d41c7af5a7d0bf69d6f9849185e1a6cc4",
+      "price_days": 3250
     },
     "AMD": {
       "cik": 2488,
       "sic": 3674,
-      "sec_sha256": "21a29c75076d90fced568785d855fc427a15c7458bc0bb153a9dedd88ad3349e",
-      "price_sha256": "3667828d4f93d968252642f62da11b06964d254aba8455ad9ac2ad412aed5918",
-      "price_days": 3229
+      "sec_sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8",
+      "price_sha256": "de397e69f5d18159ff7ce919e7ee54101abf85433b345a0126e7e72f2e89fe9a",
+      "price_days": 3250
     },
     "LYB": {
       "cik": 1489393,
       "sic": 2860,
       "sec_sha256": "a7dccdac1a57250e0f11f25532bee770d3e726c838b056337e6e385d8fc32cc5",
-      "price_sha256": "deca0b51c316de7cab244a32b18090c6796589e1fe4929e164e4c647d7bab34c",
-      "price_days": 3229
+      "price_sha256": "dbac7da6077942c442377a4e89f987380835774fc3d001e8c0278f9100c66d18",
+      "price_days": 3250
     },
     "STLD": {
       "cik": 1022671,
       "sic": 3312,
       "sec_sha256": "7189ceb2a99f88caa8e5491d1a158fc26d01ba10a79db6a0f3ba5d578f57a9ef",
-      "price_sha256": "6b2eefd302f5b30916f8975240fda76b490bfd5354ebb8b954b4eed2618143a0",
-      "price_days": 3229
+      "price_sha256": "bcb5fd84e6ce9f283a8f888153057e40af7d8eb84cf100b2d1ee5adf4e8a2e8f",
+      "price_days": 3250
     },
     "CLF": {
       "cik": 764065,
       "sic": 1000,
       "sec_sha256": "32d8ebee3800e6c9de0ee45d262312465699bfd05fb92423d9167f4f4a7a44ab",
-      "price_sha256": "6e75fbb7c38c880cab27ffecaf9940672ba6fba8c16b95f62bd704e400abd5db",
-      "price_days": 3229
+      "price_sha256": "afeff4707bd718e0d93e17ba96dcbd35000fe9636e9f1aa1d17caf84d3f2c013",
+      "price_days": 3250
     },
     "COP": {
       "cik": 1163165,
       "sic": 2911,
-      "sec_sha256": "cccc8afe3602880e8f2909266e778aa195b42e745da669a801925c593720d2fc",
-      "price_sha256": "be176d035b033d0fa6ea5b85dcfc2a915050f48895f6c3fe02aaae23ac2c6b5f",
-      "price_days": 3229
+      "sec_sha256": "ff9fe5718463fb92148c7a1c1d8d55118337258af6533d896723d4935729b4c2",
+      "price_sha256": "580cc10293e03e9d9e11cde0ca4c0974fc73d2125085e068a6df2f153d1a6aaa",
+      "price_days": 3250
     },
     "EOG": {
       "cik": 821189,
       "sic": 1311,
-      "sec_sha256": "79f3107794b95507caaecb0a0817c98eca48a6cf6986fa1e01879c164c7b3da3",
-      "price_sha256": "4166201f7267d0e0e0279099e66de31e04c1889ac18438bbc720f08782529790",
-      "price_days": 3229
+      "sec_sha256": "fa2e9b2550a36481305e3a627fcc9e4540a9387f8c8e8249ba6e5b0c499d5786",
+      "price_sha256": "58c218c5922bc51f3beb367a4abbfdbf712b7e8893a0da0da2ee3d745800326c",
+      "price_days": 3250
     },
     "OXY": {
       "cik": 797468,
       "sic": 1311,
-      "sec_sha256": "4b911cbb64fe1b78f022a147470bd4376ebf25ec71897240d6ed85654d8bd410",
-      "price_sha256": "1088ab83864e5015b02bda6e8e26403d6fa2f0bbc4930f0dd8feed1beddf1e4b",
-      "price_days": 3229
+      "sec_sha256": "e619e346707090702d29bef82bec25e59a97905bdd05fa29d0381cf01471e32d",
+      "price_sha256": "574c1c0a134c8e0d66bbc04041d7f0fc307e93ad709e5ca79cf49d694e0e78e6",
+      "price_days": 3250
     },
     "SLB": {
       "cik": 87347,
       "sic": 1389,
       "sec_sha256": "d5b4b3ed52883c18109b18edb7c44e71cd2e963b7fd6b8e1a6ccdd09e8a306f6",
-      "price_sha256": "167b94d4ba55d7d00e22599a4162e10f3330b5b41c33b899cd28673f43f02a36",
-      "price_days": 3229
+      "price_sha256": "ed30550d8b31754543afe8646db33ef1945dd0cdc91d7d59351519e0ff46f38b",
+      "price_days": 3250
     },
     "HAL": {
       "cik": 45012,
       "sic": 1389,
       "sec_sha256": "ab1e3695455db5eff9863c3bc49deb01932753b1ddec1d00cbacd4d129f0f13e",
-      "price_sha256": "8ad90e84db0c0ed66109060bbfbec416b150a1ddca83288aceef71117555e13e",
-      "price_days": 3229
+      "price_sha256": "da7ad2cd8e82226b8b7e696edb960c63299c7dd588f679b885e72401c40953eb",
+      "price_days": 3250
     },
     "MPC": {
       "cik": 1510295,
       "sic": 2911,
-      "sec_sha256": "959e8816abb188a8475cc8bdaca0862c7fbe5e3bba650152fcb4f83ea821d849",
-      "price_sha256": "765138f46c348e399c18e76f998720b71adbd0bc749055a1f46d8dfad00d9d82",
-      "price_days": 3229
+      "sec_sha256": "b70c0bdd5687638ae19151d8d52cf18ffac7f4c9af124e7e48e0ba1ae6779027",
+      "price_sha256": "ba25fcc50ec9e204297edf3d42ac8ab689c9ec0f7ed63994b53e907778d8006c",
+      "price_days": 3250
     },
     "VLO": {
       "cik": 1035002,
       "sic": 2911,
       "sec_sha256": "ba9baadcf9568df5228d6340a7308e4c5d9252d5a98542b2f4302927c97a9e6a",
-      "price_sha256": "3822af3a0b21c991fc536c2570ef2781b0b0406196154931964fcfaac5621cb1",
-      "price_days": 3229
+      "price_sha256": "7eeb7e47e7819c0efa6e92642d1326d19281084aac7b02fa75e2e153fc316c52",
+      "price_days": 3250
     },
     "WHR": {
       "cik": 106640,
       "sic": 3630,
       "sec_sha256": "769c2ff1cc3e244253386fff21bb762714d62199bf733e775037531990c4431e",
-      "price_sha256": "8e9977ee9391ae164ca283aa9953b86b8057944ea67d5e14070fe56b531baa83",
-      "price_days": 3229
+      "price_sha256": "744ea5268656056d5d120d93c9eb823ed8e548a05e894b26c8f420170f8e7f90",
+      "price_days": 3250
     },
     "LEN": {
       "cik": 920760,
       "sic": 1520,
       "sec_sha256": "91a7d0faa8e12a36a3fe382149ef599e14da99ab91ef7af12ae2bafc86b7aa8a",
-      "price_sha256": "7882ff8d90112634355607681b8bf52f4a1a27283a32ed11dd3b008837349bc4",
-      "price_days": 3229
+      "price_sha256": "c7572bb2b44e5a57b448731c097490dd1b62a8de7a79360b6344bef1d9b7368a",
+      "price_days": 3250
     },
     "DHI": {
       "cik": 882184,
       "sic": 1531,
-      "sec_sha256": "d354326179bcea875450e68de79204f60b14ba93a6fb679d0ed9c8b70e3322f7",
-      "price_sha256": "82581c95388c88a1c9eae84f1400e63f13a55e80cc99ec93448ba939ce400912",
-      "price_days": 3229
+      "sec_sha256": "2332d9daa1dfbbde97bf35de40bd3d28891556ceb599e7867ee4e05520a56e27",
+      "price_sha256": "71fad2ee30541bf571448febb19799b7061dbc40ccf0d6af3cb32fc8c3dea12e",
+      "price_days": 3250
     },
     "PHM": {
       "cik": 822416,
       "sic": 1531,
       "sec_sha256": "17025e7329aa829a6e793d63006b00178e179b40e818afd2934a8e68f4a2c063",
-      "price_sha256": "eda0f79b7015a7f2d6ab2663ceb94a099e97d23feb94ca50b10d6106297455f2",
-      "price_days": 3229
+      "price_sha256": "80733bb92815642e99992523aea310dc66bf0909100a0d5af65bebe215976719",
+      "price_days": 3250
     },
     "NEM": {
       "cik": 1164727,
       "sic": 1040,
       "sec_sha256": "26775f107d7e26532edfb2fee083de83a64de460b2a7490699253eef02f2e69a",
-      "price_sha256": "167f31e15981460d138768d29018cb891bf1f5ab154481ca8746bd8f5aa88b45",
-      "price_days": 3229
+      "price_sha256": "f5e279d0ee86a7c64dcbbc6521af7ad81224a0ee4bb6d7ccd4fba0f1b31f3e4e",
+      "price_days": 3250
     },
     "IBM": {
       "cik": 51143,
       "sic": 3570,
-      "sec_sha256": "10fa1fafa25440b2159e2054dfe47628ba4ed353a258f526704cf9beda432bb8",
-      "price_sha256": "e00e3e44c367063b9690e84d2fed49f92a89e231c6fd0f77fa6fdde22bb54a20",
-      "price_days": 3229
+      "sec_sha256": "1bfd701ddbd3a171d7e1279a78f8ba305d85784ff0335a3c736ffec460750ab2",
+      "price_sha256": "adb656dc15d99fe9b062a799f650c5484db3f690b3eeb2eaf498d5012db7e143",
+      "price_days": 3250
     },
     "T": {
       "cik": 732717,
       "sic": 4813,
       "sec_sha256": "438d1c67733ab15339da5b9b964e209f8a496c484c62246af68d726c0b78285f",
-      "price_sha256": "83c2ca5b68aa0c33c372f4e901e8ccd55c9321832bb463ce08717d65930e357a",
-      "price_days": 3229
+      "price_sha256": "0fc0b14895a94f7b325816d819daf74c31944b1eb7bd574ebb8e331d1fef8bf9",
+      "price_days": 3250
     },
     "VZ": {
       "cik": 732712,
       "sic": 4813,
       "sec_sha256": "2c96d7090f7f3461177ad2d2dc84806d057380b1efe87a3129e1de9a845b6422",
-      "price_sha256": "522f65db302747cf2b9a07aa913c49986d7291f8c7d3669f105cd85747e9b1cd",
-      "price_days": 3229
+      "price_sha256": "d14e250019d09caee2719538bf950628e6d538e7195a3050d7d08f1b9dc16e03",
+      "price_days": 3250
     },
     "PFE": {
       "cik": 78003,
       "sic": 2834,
       "sec_sha256": "8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce",
-      "price_sha256": "fe5b611a330a03e7ac8d554cc3015b9f40038c8d6c90d99a8e1bd1013b28a7ee",
-      "price_days": 3229
+      "price_sha256": "1acc825594f4b6234b85883663503cbfd630b4b5eed7f5973c2b5e2ad9ab0663",
+      "price_days": 3250
     },
     "MMM": {
       "cik": 66740,
       "sic": 3841,
       "sec_sha256": "f386e2155c94359b4e3f3a688c4b1d008d8082be0f87279cea40c15d6a04d209",
-      "price_sha256": "9e34df603352fdfd1c650ccecfce6e0c75cded144791d1f89458ce761c95a18f",
-      "price_days": 3229
+      "price_sha256": "f3ba2f02fc19beec7d22004707fe1dfb66e660c980aa23edc0a0fb327469abee",
+      "price_days": 3250
     },
     "BA": {
       "cik": 12927,
       "sic": 3721,
       "sec_sha256": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
-      "price_sha256": "8c7f66e690c40395b032e084eee31a9ed479b5059daa5de35a3ce81ed461d455",
-      "price_days": 3229
+      "price_sha256": "00fc74bacd5c0c6871153d49671fbeea85e6821fee8a28e67aa1fa1b9652e3fb",
+      "price_days": 3250
     },
     "NKE": {
       "cik": 320187,
       "sic": 3021,
       "sec_sha256": "d7aeceae21e6649e163d195729849349b27d909ab1a6eb4630a7c0c227acd890",
-      "price_sha256": "3d1e26f3c2f90fcdce1f3b8a1c10be4e0cc90706c5a3fe838639ef9a4993f455",
-      "price_days": 3229
+      "price_sha256": "5637b9ccd71280e2832f9f8490acc2755ae9663d9475dac2be9d8e7537fda447",
+      "price_days": 3250
     },
     "KHC": {
       "cik": 1637459,
       "sic": 2030,
-      "sec_sha256": "8fad66c16e535f7749f19126a986a9f43a087ca2472d063fa7742106196d88ac",
-      "price_sha256": "5af05c862db9252a7df4137f11ef658713cb91cbcb5d739adac882c816609ddf",
-      "price_days": 2851
+      "sec_sha256": "0f08734d95cc07e9bd0c1869a2307448ed8c0bdd1a74f53e6e4267607231b4de",
+      "price_sha256": "fd67b176d317633e7590da211de0f187f397cfc85a785fc378940cf340fce1f5",
+      "price_days": 2872
     },
     "CVS": {
       "cik": 64803,
       "sic": 5912,
-      "sec_sha256": "5c08d55a669ee073f26bb7dc68826076bf640f0a2b5ac5b2161408f67f96e3ff",
-      "price_sha256": "b89a3d96f62d4deffb570036c6c9d6e466627981d5819bc282ef68992b78d981",
-      "price_days": 3229
+      "sec_sha256": "e2151290dfbb08cd7846cdaae3910d145e6181d2dba3320e0fa67461ae013589",
+      "price_sha256": "86810131dfdcc9fd50883da2012b7e2c19bc443b494563a99f48a1c9e6f1da9c",
+      "price_days": 3250
     },
     "DIS": {
       "cik": 1744489,
       "sic": 7990,
-      "sec_sha256": "f737e2272b6fb76cda801a8a5d493621a917ad4f73e0752b4ab14ffda694a57b",
-      "price_sha256": "d91dfa5d9a7521de1a4f791c7f90f0084464667fff10c6bdbd474f5350e5e282",
-      "price_days": 3229
+      "sec_sha256": "e1ec77cdb22f421ebc1d9c03c4a46526ad642a668682e50a9e8cdf262c81b210",
+      "price_sha256": "9fbda366c15f5100b62b6e34ddc3dc5ce96777aff08008a895e60f7ef49f559a",
+      "price_days": 3250
     },
     "TSLA": {
       "cik": 1318605,
       "sic": 3711,
       "sec_sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1",
-      "price_sha256": "97315c1eb3216de0857b919a7106b011fc8cc73cc39026559eb56bfcc45deedd",
-      "price_days": 3229
+      "price_sha256": "eee3c60dfaa99554aee5c0d50c5042fc6ed448b52b87a712271e1787b7c9ddcd",
+      "price_days": 3250
     },
     "UBER": {
       "cik": 1543151,
       "sic": 7389,
-      "sec_sha256": "98e804db35b92010096d3eccc692cf3bda5082ca8648bbf2f55d0b7be0f3830f",
-      "price_sha256": "b3c28c56ff5e8ad30749e9c7d98af20cdbee7869566adf8047709c2d059c829c",
-      "price_days": 1882
+      "sec_sha256": "0bab135a40ee6e9c564e1eab82b9951bce782bdaa4cb13eacdc091f251ed8529",
+      "price_sha256": "6cfc4423e1d6e9571a48650a05c4f6ebf2c9d1f97d78348a6c7a1758b2f53031",
+      "price_days": 1903
     },
     "EL": {
       "cik": 1001250,
       "sic": 2844,
       "sec_sha256": "5d8ff3b5833547b39bb54e9bf9c0c2ebfeb93de52dacd4b90d1c3c93fb74316e",
-      "price_sha256": "1c1298518076359abd277c3cdb99f857d723e23a7a926beabb76cd1ad58082e8",
-      "price_days": 3229
+      "price_sha256": "bd8f0ae50a2fcd0e079cc0c905a112c28baee59aae7fc96d3d63cd2abb87fb90",
+      "price_days": 3250
     },
     "WBA": {
       "error": "ticker not in SEC mapping"
@@ -799,254 +799,254 @@
     "ANET": {
       "cik": 1596532,
       "sic": 3576,
-      "sec_sha256": "e548756a238d794e61322ba2d70b913b5d2f925c161fba73236f54a13df85c2f",
-      "price_sha256": "77fd50faf4037c2c6faf6fda6352774cfc1e05e1b7b354a4a66ac24cb27ab57b",
-      "price_days": 3122
+      "sec_sha256": "3c6e88dae7c6ee8891f2c4eacdfff23599876320021bb2c568754ace3015a457",
+      "price_sha256": "056cc32232cc9731073536bbf46d1bd4360d80c890dcb288679b9914fdc6c353",
+      "price_days": 3143
     },
     "CDNS": {
       "cik": 813672,
       "sic": 7372,
       "sec_sha256": "977d8d6f1e734ae36782942fe5dcd7a2428633ae81589c7777d1ea88af5b44da",
-      "price_sha256": "df3cf6459c94d7888fe01d5edf5daec8425d4d8b830fdd2294c6ce1d41ce268e",
-      "price_days": 3229
+      "price_sha256": "a09b7ff9b640a835ce180bc803cd273821ebb2336052c4f864f6039ccd81c603",
+      "price_days": 3250
     },
     "SNPS": {
       "cik": 883241,
       "sic": 7372,
       "sec_sha256": "7e9b6e13ac2481586b56f1db93af14b9b014a1b7f92af2a09075d7cbd51526d4",
-      "price_sha256": "2d578d305e8274c209add896c04e6c63335d6d2549512a88a34717923bbdf87e",
-      "price_days": 3229
+      "price_sha256": "9b09a86972c53bb18e9633288d75b03cd77463669c9d01c035c3dfb66a02cff1",
+      "price_days": 3250
     },
     "FTNT": {
       "cik": 1262039,
       "sic": 3577,
       "sec_sha256": "b29f9cfd9dc88b77b7ee4e957ac36599da40d1923ff1102ae0c82f3c2c78f1ae",
-      "price_sha256": "c3a01404880b219640e770e6d4d44e104d958ea74fc03760528c1ce61633023c",
-      "price_days": 3229
+      "price_sha256": "0c0df599e53eddefe3646a4df5a06763eb0b8d0e18ae4211dd592150afbf3566",
+      "price_days": 3250
     },
     "PANW": {
       "cik": 1327567,
       "sic": 3577,
-      "sec_sha256": "881c1ced47689b87bd0d5c5cad9c8365c90cd2ba4e167bcfe78ba7504e8b9896",
-      "price_sha256": "a7210585a6ef35270e410f8bca200fda3d83bf3193e2f733d1068c2d91fb0975",
-      "price_days": 3229
+      "sec_sha256": "a1e58d53a63189c6a2ff057acc503008366212e312d0eb429c0cdea613c5561c",
+      "price_sha256": "459822d34405dba2f9af10aad3fb70cab2a69c511fe9cdfb85cb0be523cda5d2",
+      "price_days": 3250
     },
     "ADSK": {
       "cik": 769397,
       "sic": 7372,
-      "sec_sha256": "4ee4631abb3cf3cb502a212c2a96745aea77cf4ba857a702f6dd5d6f39d0c991",
-      "price_sha256": "9aa556a584925cd5172f9882ed511a2d4f0f213ecf68ed2dfe9b16fb3b44e0b5",
-      "price_days": 3229
+      "sec_sha256": "5e5b795e1525b248f786ae433024d7f0cae9dc0437222ff2210be6a9a7a645c9",
+      "price_sha256": "4a9d0b7cfaa3b49eefc7da0e5149b06fb42248a512da18b6c887b66536fff806",
+      "price_days": 3250
     },
     "MCHP": {
       "cik": 827054,
       "sic": 3674,
-      "sec_sha256": "e8f8817e99e806f3052c70002d235eaa3eeec2fa0eb661c137dcb7b8f337173a",
-      "price_sha256": "d869ec8a19396e7cc479b22e498ff387bf724b13c672ca331b4577a8f4360be2",
-      "price_days": 3229
+      "sec_sha256": "c6af8d449e954a6864ce1f968885d311f2cb2fd8c30558aa00dd28843e7cbc57",
+      "price_sha256": "a82a4082b6eb8d2d8548d5c8cb189545d5292dd10b957b3eb4cbd874398b1006",
+      "price_days": 3250
     },
     "NXPI": {
       "cik": 1413447,
       "sic": 3674,
       "sec_sha256": "1993126ee402d59f6b21eaf43559a9b86dc6b62db080fc2d771542a89d0e4d86",
-      "price_sha256": "804bbd3a388c06a052e7f9ed85138aba8618d2d848b3c54a87d8a42b93ef18cc",
-      "price_days": 3229
+      "price_sha256": "cd8704e8b4134f51179cc82b34181aacd3a179128ee07fcc6c3a113d83364066",
+      "price_days": 3250
     },
     "ON": {
       "cik": 1097864,
       "sic": 3674,
       "sec_sha256": "034ea39734b6dc0a8ec0d32e5356e54cb827a07e5c6fde67aca515c39a0b6881",
-      "price_sha256": "b7921920922f99209a2d690d201be7797e53aab1fbc07a96598fdf607bf52fe4",
-      "price_days": 3229
+      "price_sha256": "1d1d0e450904770ba585e1a1b12edb13f1b09e9094383392f3bedcabb874e4bc",
+      "price_days": 3250
     },
     "MPWR": {
       "cik": 1280452,
       "sic": 3674,
-      "sec_sha256": "d113f0b9ecf74dfae04a49933d00e71a4eafe0e40dfc94318f978ceace1d4e92",
-      "price_sha256": "37995d52f305abeb8b619c8feda51cdd66ed2526ad4c62d287d06e376a6a7f3f",
-      "price_days": 3229
+      "sec_sha256": "40108f7c8e34dc73f41152eed82cd4326c115ed44b56dc1f1c2411018f7f6608",
+      "price_sha256": "dcacbe051924aaec6419fff37085ff9dc12278a4bd92ae3d54a8d18d80dd4dbe",
+      "price_days": 3250
     },
     "TER": {
       "cik": 97210,
       "sic": 3825,
       "sec_sha256": "2fd91361ee3902917c0a1e3d72dfae1c4113bc809c0f4f375a302b7a965119fb",
-      "price_sha256": "214e8c29cae64bae637caf8dcb550e46989706edf0639ddc2c726522433ac81b",
-      "price_days": 3229
+      "price_sha256": "4bd08ecfbebaf9095dedb01f240294343daf8552cd247759bf8ee535f42bde56",
+      "price_days": 3250
     },
     "KEYS": {
       "cik": 1601046,
       "sic": 3823,
       "sec_sha256": "fc20f41fcc4d4de7f2e33ed60fcffa45e3da2e4f2222876522fbe5e9eed35b51",
-      "price_sha256": "3441863846f61a8fcf242f28872168e43240ceecf08db42f779cb541053735c2",
-      "price_days": 3028
+      "price_sha256": "ca74359c850b87b223fb235801d2ec6ea6f459f8d0d3404ac51f20b981e63321",
+      "price_days": 3049
     },
     "ZBRA": {
       "cik": 877212,
       "sic": 3560,
-      "sec_sha256": "088b7ddd8e1833b9c11a792460a164736754bd47928fbabf9917ae20d8ae064c",
-      "price_sha256": "fc0dd645dc4f5bde1ac28cce81da814429e50316831568212a52ee2ad314e0ca",
-      "price_days": 3229
+      "sec_sha256": "7df193dd4b4e7ebc5fc8cfc4288a2608e04f08d83b5e43f600c21343bf95d1ac",
+      "price_sha256": "55b53f643f6f5575fca5b6c7fbf9e39260fb077c2f8edfc2a2410d9e4a2fdc8c",
+      "price_days": 3250
     },
     "CDW": {
       "cik": 1402057,
       "sic": 5961,
-      "sec_sha256": "ca3eb3622f3a1565073331430226b5cf0c5c0afcc01a4eb85e9152c7aa5105b8",
-      "price_sha256": "6b425bd94d2d32149ef84ccead53fa5a5337adf6259b319ab81f11d1994ae63c",
-      "price_days": 3229
+      "sec_sha256": "b2af9df23455df5608379c082784d59870917207ff1b865024964232e1abd6b0",
+      "price_sha256": "1766c9faf446b6af5cab249e9fdb8710058a6716c4b377d497212c1f9a655b3e",
+      "price_days": 3250
     },
     "IT": {
       "cik": 749251,
       "sic": 8741,
       "sec_sha256": "29dee6ddf7f9d827dc0f8cbc9867cabb6e1c346dd261fa5c85c448cbe811c0cf",
-      "price_sha256": "8d4a67b28b1fc9e6ad1f0ad165435c8ad1016c3f7566b019625ea494473db52c",
-      "price_days": 3229
+      "price_sha256": "c4baaa9076df0ef678054d53cfc222de17c269a91920cf19ef7e17cb9ba5ec27",
+      "price_days": 3250
     },
     "FICO": {
       "cik": 814547,
       "sic": 7389,
-      "sec_sha256": "164900f63f418ba0aa023d98fc2088055279c33419ed413f5c17f48b380b97dc",
-      "price_sha256": "0be6813901e0ded9bf22b6cde4ccf16338fcff063173257c5d091262fb4831ea",
-      "price_days": 3229
+      "sec_sha256": "9c68dc7d4e26e3dc00fa95420e15a8444a50bef0bd79321b70ca078e156a0894",
+      "price_sha256": "ecd6f22efdacf20aa036476ac3c2c4a15a58a9500e2c6e58b0ba7e5dc43e1f0c",
+      "price_days": 3250
     },
     "VRSN": {
       "cik": 1014473,
       "sic": 7371,
       "sec_sha256": "05e685f8317fb5b3ada932917c10491ea152a49c34b18c87ecc807183c3925c6",
-      "price_sha256": "31120796f57f062e37bafb32218bf4c4ab829a70e2098a601efd88c274c11cf9",
-      "price_days": 3229
+      "price_sha256": "b3f8148ba1d176a6c0c9fb7ab06802e501967ba0045cc2cd1dda373242a4a7ff",
+      "price_days": 3250
     },
     "AKAM": {
       "cik": 1086222,
       "sic": 7389,
-      "sec_sha256": "c68c8db25a5b809ca1ae6dfafac44bd2bf2cd13a8c7bd86a985ef1baf236b641",
-      "price_sha256": "aef00d1d20855690276e9ed9a8fd62f5528f903c0e696934c68b0d77a55364dc",
-      "price_days": 3229
+      "sec_sha256": "a95d270abe638614e4bad75ddf18922cde37fc1f03091696a25f51e54e90a755",
+      "price_sha256": "637877401117145dcf00cfec246e1ec5210f5c7c6e65456bb0c5e3474791d737",
+      "price_days": 3250
     },
     "HPQ": {
       "cik": 47217,
       "sic": 3570,
       "sec_sha256": "351d1874f2847fe331549968693423be2a4374a7731422f86687ac66da7af5f4",
-      "price_sha256": "810e6d99cc92c13068d78c5166f9344e29c73016636866c2db9fa364cc4a8fc2",
-      "price_days": 3229
+      "price_sha256": "6b39861e4b3f25189c40f4a03f27b6da80676007901f05134874697566ec38b0",
+      "price_days": 3250
     },
     "NTAP": {
       "cik": 1002047,
       "sic": 3572,
-      "sec_sha256": "544e1e648485597c97423e20161c693df3b6ee55c6a2d38a1e8e2539bedfbfdb",
-      "price_sha256": "039114656009fb3a06538f9cb75bb324649ccea6a4888c51e61619fa2f9be4c1",
-      "price_days": 3229
+      "sec_sha256": "5f9a3f2a9137d55ec5ce62e69294b0288567fcc7296d3bb874654b751a96b14d",
+      "price_sha256": "838da76a85a11c69574e8b0fcb012085c8f832953fd18248a7ff2d022b67842d",
+      "price_days": 3250
     },
     "WDC": {
       "cik": 106040,
       "sic": 3572,
       "sec_sha256": "40160bdeb0eac939896bcb6a9f79b436fc467c41b473c17ef673e26fdccb80e7",
-      "price_sha256": "23ef8a472cf40c1ce775ee8a7bd5b0cb3154ce194570fd24ada7a5409f7bc4dd",
-      "price_days": 3229
+      "price_sha256": "2932e0567984ea978bfa1bb25474b55d93b1e689bd53db7ae6635a62a902c335",
+      "price_days": 3250
     },
     "STX": {
       "cik": 1137789,
       "sic": 3572,
       "sec_sha256": "427554dd43058a9b743b8cfabff1e59f481448c3bd99927b100a87c403955829",
-      "price_sha256": "4b20b5cb7fe2aa52f76632daae7549f728134cc08b1d9ff00209fa4dcccbc160",
-      "price_days": 3229
+      "price_sha256": "9f7394f7a1afcdc0d2ced48787222a43555c98e1162e3831ab0e177d037d345e",
+      "price_days": 3250
     },
     "GLW": {
       "cik": 24741,
       "sic": 3357,
       "sec_sha256": "76e82ad0d8b2fcae3cd6b14cf5d75f950c0f5be54a6cb744127592faa8cc93fb",
-      "price_sha256": "0f822ebb77353fca44f2bd73c4fc292d9aef8481fe985c27d8c2aed5c4735f51",
-      "price_days": 3229
+      "price_sha256": "bbf0a369832838651b1e34ac6ca377ae2949d9a0902c6adcb462c5f84312e16b",
+      "price_days": 3250
     },
     "APH": {
       "cik": 820313,
       "sic": 3678,
       "sec_sha256": "e2f254c81670b79471a615be4fd7b602663d737f96164bfdca03d226353aff3c",
-      "price_sha256": "1b2d6d36815bddf047a3e7832491f8f4b55ccd478fb59bbb77837a2f069dfd0f",
-      "price_days": 3229
+      "price_sha256": "24627102613048451df3e889ab212f36b194ff87528144ac602c8b4b455acb16",
+      "price_days": 3250
     },
     "CTSH": {
       "cik": 1058290,
       "sic": 7371,
       "sec_sha256": "832bc2e6327c8c9ed73ebbe3533623836b085231c7c2df6a1f41c1e9e87f4e16",
-      "price_sha256": "b8dcc01016bdec7a0c1272253f038187f2f6f2ba4dd9fd0261259883efbc4704",
-      "price_days": 3229
+      "price_sha256": "467de2c4cc0e1ace3e19cd25f536cbf2e03b16f75d090b6d7257f58d70324d14",
+      "price_days": 3250
     },
     "REGN": {
       "cik": 872589,
       "sic": 2834,
-      "sec_sha256": "15f402dcbc7d066a31ac9abcebbac6a09876f651b16e9f93398f16d4b95c5832",
-      "price_sha256": "307c13ced9d0ea97463d13683539311732fc021643fd26c24fccf5bfba3125bb",
-      "price_days": 3229
+      "sec_sha256": "d47a08403f501788b73699104a957f2d6d7877282e690058c932754a96d1455e",
+      "price_sha256": "65678679be6b4d8f99353de8c420850bd15225e7cf92af661e5976e2900fdeb2",
+      "price_days": 3250
     },
     "VRTX": {
       "cik": 875320,
       "sic": 2834,
-      "sec_sha256": "3f73be48f9279b6b1c07339b9c5ea0e2a7f5d757cd6f8c4015e141ec7ed8e4b8",
-      "price_sha256": "9ae26139c8c6601f6418286b42450604f05019e2d72cb459f1ea0b5a5caf5e86",
-      "price_days": 3229
+      "sec_sha256": "f945af214c4a738f8210c12cd72e3aeedd9257f77a8e0c060a23262ac1ae4e25",
+      "price_sha256": "a919478e5f9767917deb1116c2c909968d5a73e7aa4e4433d6c66b60ea63a406",
+      "price_days": 3250
     },
     "BIIB": {
       "cik": 875045,
       "sic": 2836,
       "sec_sha256": "61389e4963242629c5440129978761851e52624625fecff6fa504cf852b1fc5e",
-      "price_sha256": "14a35bcdb224e92a75d758d34a13397b99f3120a03d72537b3857b8d106efa30",
-      "price_days": 3229
+      "price_sha256": "087cb5ed210296c8cd3811e2c49e419cb1e744234744fc4286a26b27a9c3d997",
+      "price_days": 3250
     },
     "ILMN": {
       "cik": 1110803,
       "sic": 3826,
       "sec_sha256": "cf3644fa4d3398dbff32695db7b422a8ade2169b9442aeb9f9a0b368a5c8d47a",
-      "price_sha256": "4b97a569defecebe07a2fa86a2ba922342896bf0ac33b3a119b7e06e2db40f30",
-      "price_days": 3229
+      "price_sha256": "b0f9044abde2bda8ed40b918968680f0cc5fcec52cec62467302101106c8e102",
+      "price_days": 3250
     },
     "IQV": {
       "cik": 1478242,
       "sic": 8731,
       "sec_sha256": "3b9e8281bf95caea639823eb1308ea0eaffa9262b5b0a1ddb2efd4824830bdb1",
-      "price_sha256": "a031b76f28786920128b0c987edb06b0ca80ca935239eb96ac547fe271a45e5f",
-      "price_days": 3229
+      "price_sha256": "8dd358ebd6d9ab2fa33b5a6ecba2cda1d90b1aad2f094cfdd9f715dc493a0f7a",
+      "price_days": 3250
     },
     "A": {
       "cik": 1090872,
       "sic": 3826,
       "sec_sha256": "c1dc449b186de4294c8dbdbb9e3b0f74eee3628c3fc5836652ff7ab8c2040ac9",
-      "price_sha256": "20d3ef8087d135f0498f925e2112a5b6eea4f060a60fffaf240b23110aedd271",
-      "price_days": 3229
+      "price_sha256": "c43ee7303232cb04c092add29861eb0b566f4a1d730da4deabe7bd9e8b795304",
+      "price_days": 3250
     },
     "WAT": {
       "cik": 1000697,
       "sic": 3826,
-      "sec_sha256": "f36772e3c932728e55fc7b158a25d0ab2189ad8ffc3a3e02408c7bfd3ae0b8ed",
-      "price_sha256": "32bfc65c5cfceeb23e4bdc3d1aacb05fb63ae5a821ea76006985d137f91f2908",
-      "price_days": 3229
+      "sec_sha256": "2af1facaf3c3d0e96fbb4d70e43acb1ed0555e6f1e483943adf974c68c16aafa",
+      "price_sha256": "94e0be8d97352b89acb9d41f3c0aefada1384f97d5a114c268d0c5e0f27c5313",
+      "price_days": 3250
     },
     "MTD": {
       "cik": 1037646,
       "sic": 3826,
-      "sec_sha256": "96802dbb20a5201bd0b672df752020b95041823f06bb80399a4ee58971f0933d",
-      "price_sha256": "f814791c76c673cd157b631d9a8e799685925d14beb3c3a5d3e8957037e4fdc6",
-      "price_days": 3229
+      "sec_sha256": "430556682a6b4cb1203c82e19f514044589d63a7dc91193899eaa0ceeb85eb22",
+      "price_sha256": "3c7877367267e446dbb0e21075e3ed05f9b0d0f6f8fd70d7c898414cb54f529c",
+      "price_days": 3250
     },
     "RMD": {
       "cik": 943819,
       "sic": 3841,
       "sec_sha256": "df65211e9a4ea9289379502c66216d83781cea80bd3649a111e0637d998695c7",
-      "price_sha256": "99b96cf325c8bd1ea0c6d9122933c0860009a54941cd4d7bc5d6def1de3ae94a",
-      "price_days": 3229
+      "price_sha256": "53c87a197cd771423d277051b8744f5db1b8f0238d2c4eca7be7a6bc18c056f9",
+      "price_days": 3250
     },
     "BDX": {
       "cik": 10795,
       "sic": 3841,
-      "sec_sha256": "2412ff584fd74aa61f919bc5813a0bb523fdf03f20d6104f3167cc19c3ba84b9",
-      "price_sha256": "b628382590c77be2ec9c774e03e4bd586ff5b92c82c9000cb27e74f0a848bea8",
-      "price_days": 3229
+      "sec_sha256": "83230dbe21b0d5b98f1ae6f444c8d8837e362c4b40ef1deedf47ebf1e8dd182d",
+      "price_sha256": "ded2ec9102b080bd9077ab994a8223bc0ea0ddabc09ba5b6e1d7abf5a545420b",
+      "price_days": 3250
     },
     "BAX": {
       "cik": 10456,
       "sic": 3841,
       "sec_sha256": "85e24f003ab1700a62f81d0481b482becf2c74f1d6c56b26ee9561c274fd531c",
-      "price_sha256": "458212a9172019f0de1359186fca8693b92c4190851be17273028cd18ef49d15",
-      "price_days": 3229
+      "price_sha256": "5fdc18214b435e0bbec8fa87df242532bf424315a472b600487b9e72f1538a23",
+      "price_days": 3250
     },
     "HOLX": {
       "error": "ticker not in SEC mapping"
@@ -1054,555 +1054,555 @@
     "ALGN": {
       "cik": 1097149,
       "sic": 3842,
-      "sec_sha256": "5ad933a808d717ac885a7e416d10b9cce8fc1b0abd920234d9695307ca2f832f",
-      "price_sha256": "0b2d755b52a0a6e954c5f6bfd54b8429aa9e080d389f3c861a2f4b66d45344a1",
-      "price_days": 3229
+      "sec_sha256": "6b2cc56278b81b8f379ce2e42268246a6be0766956f2cc7c58f748250888ac50",
+      "price_sha256": "f9de9ba9e3d8222543ba3d6d936e0e557e67b9d17fd7b7d9dbe1fcfc31552b7e",
+      "price_days": 3250
     },
     "DXCM": {
       "cik": 1093557,
       "sic": 3841,
       "sec_sha256": "df15465e89f092e6b10c1ef309d5c529b07c13961153a7319b3ac1d84e926472",
-      "price_sha256": "c8fd3ffe18edc9ba302ae846c171e8470ad499d23c8747a46a1e6ecde4ec4eb4",
-      "price_days": 3229
+      "price_sha256": "a8c9e32e4db55bee7352316e54dc4c0ec090f1a128f15894dd34a866dfe47df4",
+      "price_days": 3250
     },
     "STE": {
       "cik": 1757898,
       "sic": 3842,
-      "sec_sha256": "1e7f3150c0cae1f0b976f5424b71c1ee51584399ee4162841d6db8063319b089",
-      "price_sha256": "6218e301e80507f63fe734b912850e660c0c8d26f206ec6dd538b422039f2351",
-      "price_days": 3229
+      "sec_sha256": "31662bb2d28f49164fa3547e04a1031902a5f81754718dc53cfdb59c6f5d9194",
+      "price_sha256": "be4044a24c440bdf93fcfe6dab67390a6bef1d8f726cfb78c6a6792e0abfe08c",
+      "price_days": 3250
     },
     "LH": {
       "cik": 920148,
       "sic": 8071,
       "sec_sha256": "024c2cf75688e055ad5622fdc92a79e3bcd20a8dab40b5cfe8ede52c0e1cd73f",
-      "price_sha256": "6d243e4175826f4942e76d44f9ebf063b86b17ed60f51037f1a225cb26312863",
-      "price_days": 3229
+      "price_sha256": "b9e06a45f4078f93f1d0e1eae02b1613c949c814a29e002806da7e83f317621c",
+      "price_days": 3250
     },
     "DGX": {
       "cik": 1022079,
       "sic": 8071,
       "sec_sha256": "09c4c56d1f8e8f97aee78bbd00f9c541df50228d673371597e4b01925dde28b9",
-      "price_sha256": "5a70d50e0ae18874296618e5a243282c77c9714eb14b27732dda3639a32ee187",
-      "price_days": 3229
+      "price_sha256": "3a5c8258726a5067a57043c4f3795ede6cdede335dec6bd5975996625fc506ba",
+      "price_days": 3250
     },
     "HCA": {
       "cik": 860730,
       "sic": 8062,
-      "sec_sha256": "142dd900385ce86fc11006f4163bcd6e48046dcd95d8adf4ef709e54a8bb0bbc",
-      "price_sha256": "8ad7974abe02adbbebe0d657573763eb1d9548f2de43a2683ef2e8cdc3238635",
-      "price_days": 3229
+      "sec_sha256": "5895f10c36e6da57e73c5a7354bcb97449c46b6de882a1106b2abd4907e53274",
+      "price_sha256": "8f987b24c8c0ceb98ea23f0e15dd115a2c8ded59837b29e54ff0915736db0887",
+      "price_days": 3250
     },
     "MCK": {
       "cik": 927653,
       "sic": 5122,
-      "sec_sha256": "435891f1a2c1f818252726af1c515add6885f06b80cc11aceeffc620f32c103d",
-      "price_sha256": "e9920ac4a8f3f03d8cb955681e9de31fcfc6a66b76547cf7d651f15523753a74",
-      "price_days": 3229
+      "sec_sha256": "e6d67430aae92b8cbc7bf08e0b5df96c5af533fc85947fa5a74e9d99c31b9604",
+      "price_sha256": "4fe1781bc90a30c472815f4c1a03058b945c2e9a5b35703e69c3dc1fe5418cc7",
+      "price_days": 3250
     },
     "ZBH": {
       "cik": 1136869,
       "sic": 3842,
-      "sec_sha256": "b0d94fd0d04415e1186c4cd88ea979b5075083c5846391ee1ffe80f41319afd2",
-      "price_sha256": "0ac6d5ea2340ce2cdbcc4fa792c2a80696fccf89cc9954e37817362142ec04fc",
-      "price_days": 3229
+      "sec_sha256": "afc2bc659aa29977778f1737ada88edf80bced7ea5faeada9c9891278e36e533",
+      "price_sha256": "ca10550c62bd95a6f481b83ca322246127ea35379d56ecd79e5b32a484a44b0c",
+      "price_days": 3250
     },
     "ORLY": {
       "cik": 898173,
       "sic": 5531,
-      "sec_sha256": "29a5e7ccfb4acae0edb20b5c9f9bd6dd8c68ca08da883bb2ae34ad1c5e43ec77",
-      "price_sha256": "e67bbb3826057d8b6b0a2fa7a01e9bdb35683f0fe586c553b6b8c4f583418a79",
-      "price_days": 3229
+      "sec_sha256": "d8455ae8b64585f733c464df366495c4dd2a4ba99e323437a357fe1ce2e1e69e",
+      "price_sha256": "a6130ad4ce125586e6ddd8db648de74fa99b70b84d971fb9228316a1ef679be2",
+      "price_days": 3250
     },
     "AZO": {
       "cik": 866787,
       "sic": 5531,
       "sec_sha256": "c6061b68ff1a580126db4831d3d7de364eccd57e9f8dc6b019b763b4bf441758",
-      "price_sha256": "f1d22916eb4a692fb492b266b58a75ae0aa7bf042654529e9159d7cb3c4f311e",
-      "price_days": 3229
+      "price_sha256": "8213d6d050df3d7410e63052578aadee844bb12fff20c27b11cb35154bd3286b",
+      "price_days": 3250
     },
     "TSCO": {
       "cik": 916365,
       "sic": 5200,
-      "sec_sha256": "800c0941fb0f475697aacc63f4d287b0cf89b57c556e2d717cbbb4e6d7975b6c",
-      "price_sha256": "e380b163833c7a7aae6d0a5a11d600d366586501fb309779255964780efb7e71",
-      "price_days": 3229
+      "sec_sha256": "ca98edc4a5cbbfd95c4d2a25b12f151929153496e810f065202e1d17c89e69f3",
+      "price_sha256": "319a00f7609c72275d5de9df870bd3608629fc7194ce57454faa37fcd1e475b0",
+      "price_days": 3250
     },
     "DG": {
       "cik": 29534,
       "sic": 5331,
-      "sec_sha256": "16157a14c6c91f04a8b3e89ccedfc91ee0d5ea6978f8c6ed1d25d8cfe73541cf",
-      "price_sha256": "abeb473571f5b46bbdbedb71acaf08e259d64f7fa0a2018a1bd87f17642fb151",
-      "price_days": 3229
+      "sec_sha256": "794f536d6c3b8838ad834903fe210c84fa3582f48d73dad012cf9147d64166b8",
+      "price_sha256": "108168bdc6e10d54988432ffb61ba6df2c4427f6899827eee83d8d0016b6f3bb",
+      "price_days": 3250
     },
     "DLTR": {
       "cik": 935703,
       "sic": 5331,
-      "sec_sha256": "e848ce86b0df51740450fc079721862fb958621c0c62a59a739af96ff8bdb5ab",
-      "price_sha256": "41b4055de06c85046330f194bdf7950f9e471e4ebc06bcf787fea1e32160d8d6",
-      "price_days": 3229
+      "sec_sha256": "84f9eb2dbbfcc94e8c5229ced5bd5966a72b8db6c543470e9bb17cc6778464ef",
+      "price_sha256": "9f97adc01a329a89fbaa79e198b393e73c5d5eaf59fb5e2e25ea82190734e22a",
+      "price_days": 3250
     },
     "BBY": {
       "cik": 764478,
       "sic": 5731,
-      "sec_sha256": "c9cd833d8edc99921ff5d5fb26d6b5b7ef2a2109ebbba7107fb1a4127c3c7149",
-      "price_sha256": "3a1809cf5d14e41ca167ba0a5f7200a67735b0ad99e31ddd0fc585d430ac2f64",
-      "price_days": 3229
+      "sec_sha256": "52f9ef79c424bf8ef88e3549f393cfa678df923ba102c10ec42b52e04fe219ff",
+      "price_sha256": "717c8d9f9f8d6f308302e167afce2bcfc7765757b735eb92a742c8023611a857",
+      "price_days": 3250
     },
     "ULTA": {
       "cik": 1403568,
       "sic": 5990,
-      "sec_sha256": "61331566ead1af34f46eabe3278cb4d986819bf8c6c06c60e41b11e80365c69f",
-      "price_sha256": "4c808db744e9e3b0abe55b299fa9b8c7f1d7fe4fafb152373ecf9d535a2b74de",
-      "price_days": 3229
+      "sec_sha256": "4904f28b93f89c493d740358713ae783de71ee733f5e14c6d6291d09b930386e",
+      "price_sha256": "fd765e66deab3c971dbcb6a2ded44f7a3ec72ab3c5c83e537135ef37fca51d01",
+      "price_days": 3250
     },
     "DRI": {
       "cik": 940944,
       "sic": 5812,
       "sec_sha256": "2b3918ae3c88dafaaa29e36675a06ff6f460f720322ba549f29e6484d2f42211",
-      "price_sha256": "1507bf34908a6a78b352a27a05fea85cd3a4f35dbcf93426b0f7c6ffe3459b18",
-      "price_days": 3229
+      "price_sha256": "87f5c4b554b2d6659fd74e1d7e98add2a4260e2254a13ffb8eb89d53b665f21c",
+      "price_days": 3250
     },
     "MAR": {
       "cik": 1048286,
       "sic": 7011,
       "sec_sha256": "c616767908efc003b27a5d1cfc3695330effb981849fcf5fdb0daf99bf38a31c",
-      "price_sha256": "f99cdf628325377747f5fdb6647358f68387c6ee4a8e221761a15c837ab47353",
-      "price_days": 3229
+      "price_sha256": "833268af74ec9d3ac383e807d20e1881a2cb78677e524130b3579f433df2db85",
+      "price_days": 3250
     },
     "HLT": {
       "cik": 1585689,
       "sic": 7011,
       "sec_sha256": "c27897718118767822c0a30ce049d6d8bdc207543270beb95df541b02bec3dd1",
-      "price_sha256": "69833bee0def37e059b836f9130b9469c79d76c8f52c6035de2236932f041564",
-      "price_days": 3229
+      "price_sha256": "a97b62218faa904e7bacb7f32dc4385543b7cfcaa9a43b9496b9e064a9248ef1",
+      "price_days": 3250
     },
     "EXPE": {
       "cik": 1324424,
       "sic": 4700,
-      "sec_sha256": "4af44d83f624debf00c30657f3e7753ec05806b108029432edbdcf291c18d163",
-      "price_sha256": "0a8fa1f5a19c19310d2a3bdbd0e21db8cb5e77e466153bf79c038a7ca9752004",
-      "price_days": 3229
+      "sec_sha256": "9750f86952d20e12f9c8a4d0516c37d4be37a5737e783897d61504b612fc3afe",
+      "price_sha256": "7a847e3d1e8643b80e7d5f5076ec20bdf6aa62b330d5956223c31c6b3e53deae",
+      "price_days": 3250
     },
     "POOL": {
       "cik": 945841,
       "sic": 5090,
       "sec_sha256": "a74c3ae2156edcf980a823c7af4ecf8ceee0ae8c0305b288987ecf5f6bd31700",
-      "price_sha256": "2b22e266d10fb5ebf86cdd75a650087f022f94f012dba8a7a9b48659c84a4a62",
-      "price_days": 3229
+      "price_sha256": "94947566b83b2f2cd4daf45e597a89c1d18a155320af424c3a68c8b765cab51b",
+      "price_days": 3250
     },
     "GPC": {
       "cik": 40987,
       "sic": 5013,
       "sec_sha256": "956bf62f8f6a8b2b2d1a3728de57c5937a7ca28a5d2c7af95ec098e67fa11a0b",
-      "price_sha256": "2b1b6ecb3c5d248ca9a46930875e577a02d81bcca71a1f982c0fd7bf3c436036",
-      "price_days": 3229
+      "price_sha256": "6c431840a93f24290bf908777621f344992bd0234063db9827a0769896aa4223",
+      "price_days": 3250
     },
     "LULU": {
       "cik": 1397187,
       "sic": 2300,
       "sec_sha256": "89f7c4fd2ad8016bb521a2a2999da6515819d628d61ea81c773d838ba2addfaf",
-      "price_sha256": "f24e459a1dda7cfbfd7c5332507f10020a916390bc4775160d19a4e13d47214a",
-      "price_days": 3229
+      "price_sha256": "763f596252767d6728cff556b090ec595d496c26baff9587c619ccb3745f1f34",
+      "price_days": 3250
     },
     "DECK": {
       "cik": 910521,
       "sic": 3021,
       "sec_sha256": "1b12d2ca83a74f796726decba28a56bfaa31378a005d9216bbfda326baa701f0",
-      "price_sha256": "e825cff4811bc45ca81399b249f34216ecef22f19a1dad6d0a981ff3dbf0c5bf",
-      "price_days": 3229
+      "price_sha256": "403a8483e480ee77a42635ea9293ba07af3bc08de611a336018346bb6244c671",
+      "price_days": 3250
     },
     "NVR": {
       "cik": 906163,
       "sic": 1531,
-      "sec_sha256": "fd4d2725c8de5bbcb217563fbb81ece606eef0671a7f6931be44c1d01baad6e7",
-      "price_sha256": "8f27eb246a67193d4f5b1c5f4e361753657d8cd94411c14293beee7046090b09",
-      "price_days": 3229
+      "sec_sha256": "efd9c7ccb7f1e87202804d8c38692949292498c98ce0d34eee627032e3585f6f",
+      "price_sha256": "25843c316bbd739ab731d00888b4c757e22299482f0f9241713a2256831bc76a",
+      "price_days": 3250
     },
     "KR": {
       "cik": 56873,
       "sic": 5411,
       "sec_sha256": "f960cd5977a109fbba07f6fbb5da02280c3c4b71e4f89e01f7e46bd4610fe1a0",
-      "price_sha256": "528bfdf692cc525317214ed941e947295381afccfb0a39499c4a4366113ce4ce",
-      "price_days": 3229
+      "price_sha256": "434498431594b769144c984efadb5879988fe0b4a918144b08405c13ae42e0d7",
+      "price_days": 3250
     },
     "SYY": {
       "cik": 96021,
       "sic": 5140,
-      "sec_sha256": "7e1f5a09cbf7f2b6fdcae2845429574fa6b4f60ae7a5a955403b37a55d23dcf5",
-      "price_sha256": "7228658c6c3c3e8620120ed4620dd5ad741834d48a507f6a975b9bf6bd4189db",
-      "price_days": 3229
+      "sec_sha256": "5c1381fa84d410bd2f4ed1af6ab8184886f3dd037b8ca9146b8c25d02eabca2a",
+      "price_sha256": "0750015eb9f04b24d86d17d93b9c2bff14f4a4204777e78127de2cc9b3d38087",
+      "price_days": 3250
     },
     "ADM": {
       "cik": 7084,
       "sic": 2070,
-      "sec_sha256": "143a6bf88adeafcd9eeb218722dd5059584ff25dd15b7d056712930c735567ea",
-      "price_sha256": "74bba7cf2691d0e8442bb075146534c42ebe082a965b6245d2fd5096408ea000",
-      "price_days": 3229
+      "sec_sha256": "147bc815eca3608ebd4be6fb40c6f4ec365d95b556d1c4a3a62543df769e1554",
+      "price_sha256": "0315c75a09d5bd41954950ee634ddb2159913b6c5d0db68a4162ebbe806bdbed",
+      "price_days": 3250
     },
     "TSN": {
       "cik": 100493,
       "sic": 2015,
-      "sec_sha256": "24a6a5c4789b2f7a7b07b229d2158838c030e4cccd2ff08f8158ec56c35b96b1",
-      "price_sha256": "7eabfd3f0012143ec0880ef909b2c03ef04fd61d926e11121d237568f5ddaeb5",
-      "price_days": 3229
+      "sec_sha256": "20209f13695672f43b5132427b3a07e866b508b507d4eacec7d6748a643cb880",
+      "price_sha256": "fe9003367d6edeee488beb52fe2a581cd2be724fba90a020eee462956b546383",
+      "price_days": 3250
     },
     "HRL": {
       "cik": 48465,
       "sic": 2011,
-      "sec_sha256": "bc5b56b2f0760d26b7c4c348e3ad6bad5f5fb9895066a0336d7ea47107c9a8cb",
-      "price_sha256": "14beece491a35d5f9c76133ab9fd6f68bc326e67cd91f11dd8134273139aeeea",
-      "price_days": 3229
+      "sec_sha256": "7486eaabd09fced83c2d469a62afb2ab14ebb629fcae17654934853de4c91b13",
+      "price_sha256": "3965e9127749d1953ff84fed2b966ca7c4e57d357800e82147c8c9dd5c55946f",
+      "price_days": 3250
     },
     "CAG": {
       "cik": 23217,
       "sic": 2000,
       "sec_sha256": "900d101a9bcf39f363d19108a72eb39fdd309bd01c3a97e09410868b50c71331",
-      "price_sha256": "1dda66b20acde4dd284b022058444081a252255310bbeb41ff70b0b022bb56fe",
-      "price_days": 3229
+      "price_sha256": "820e5e64297f1074624e36955822d94506c41aaff5afdca86510c1591866d047",
+      "price_days": 3250
     },
     "MNST": {
       "cik": 865752,
       "sic": 2086,
-      "sec_sha256": "64144475e8bf6500e75b335c46c775c2f1f9d1c8e708b9d71f43f1d6eb3eed07",
-      "price_sha256": "0de70b15f5be415065623e8dff75f06b776f2440a71ef8e8fb64ee3a7445c32a",
-      "price_days": 3229
+      "sec_sha256": "8c146f270b02f9524d76c29ff719339cf38c134ee9b1ed5b36c9a047a9942382",
+      "price_sha256": "14871e4767b80439fc265ad1f2d5f9e0951a6e26a83c66ac74979335c7b9c31c",
+      "price_days": 3250
     },
     "CHD": {
       "cik": 313927,
       "sic": 2840,
       "sec_sha256": "812667819bcd18f13c2f87b65548b882ad260044a1a84517771ec1b0083b9324",
-      "price_sha256": "62737a060a4df2ca37b09ee3dfa34abcee39f846acd7f01ad16e5fa68eaa7fce",
-      "price_days": 3229
+      "price_sha256": "4c6705934364b8a134155bf43860ca8d24166947ca923fb5a9ac8437946fad6c",
+      "price_days": 3250
     },
     "STZ": {
       "cik": 16918,
       "sic": 2080,
       "sec_sha256": "353e727136ceadadc684b9c5e2a2a452acd9ee01b6e0b6a48a6afe74f90d7a1c",
-      "price_sha256": "999fbbe8326f184c2a16bcfbd7944a6ec99597b3eec6631c7166f91aaa507368",
-      "price_days": 3229
+      "price_sha256": "ff2d253206c6df463d4593e2a9912441fea09583184cabc9bba4b4daa16a3b19",
+      "price_days": 3250
     },
     "MO": {
       "cik": 764180,
       "sic": 2111,
       "sec_sha256": "2c194634e0179023c99350e13ead15781d92091708f1886a3755f1eea70a01ad",
-      "price_sha256": "29c50d35c25dae648afd99d3a74324cdcf26dece08326448c33ae3ac15ff3d4c",
-      "price_days": 3229
+      "price_sha256": "30aeebb8c4cf0160be7127f7aa866db3b15e22f6fb7666521fa5310dea1b6349",
+      "price_days": 3250
     },
     "PM": {
       "cik": 1413329,
       "sic": 2111,
       "sec_sha256": "f58cd15a2dadd8202ce34e64dbba0b73ab8710032a0b52ea973cb241a6138709",
-      "price_sha256": "b9e9a0df5a4e2a69d1149ac144ca3b63d9ddff3764de4deac767ba9cc45e3d79",
-      "price_days": 3229
+      "price_sha256": "a8de7b83286b654e966899adc65ac96a3515ccd8ac75a5d9eef2c1734479c2be",
+      "price_days": 3250
     },
     "ETN": {
       "cik": 1551182,
       "sic": 3590,
-      "sec_sha256": "109482303c686ea9a3927143981559f7285115a0d15e7baa226d3c705c664e02",
-      "price_sha256": "22437778d424e90502b732834bda227611075ea5562492d0076afc4b421bf3e8",
-      "price_days": 3229
+      "sec_sha256": "c1ef3cbb7cc1226ff23bdd5c364f0923c23121844efb9d82d188fe2a667b2761",
+      "price_sha256": "7c8eaa1e60002c1484852477eb249f83d75fac33ec44a0d4c403aa747d80e975",
+      "price_days": 3250
     },
     "PH": {
       "cik": 76334,
       "sic": 3490,
-      "sec_sha256": "68a9b3259484f47aa5f0c1556cb4446e0cd100821ad6c66be8064a1b7026df0e",
-      "price_sha256": "8fa3701fd22a4f236eccd1809c114cbd54569d3018d0ebb17c4f0569f5777a0f",
-      "price_days": 3229
+      "sec_sha256": "a5cfe8c9b3de17b8376cab3fa20a3b8645511ae2b313aeefa17592a74d336390",
+      "price_sha256": "2191526951360dd69e631524af245f98ab4a3a884837f79926bdd26ab98b34a0",
+      "price_days": 3250
     },
     "ROK": {
       "cik": 1024478,
       "sic": 3829,
-      "sec_sha256": "3a514cb5eea60c9984f6597cd4eafdc6500a57af0307461f00d4f2dccfaa1446",
-      "price_sha256": "7329636cacfc63da36c18468be8a41b90a2b9462727fa6a3973d3f31e6383550",
-      "price_days": 3229
+      "sec_sha256": "662b8b39c40da60aa38715b64d43f42ba560847c648b58c2623bee41a632a315",
+      "price_sha256": "0ed930e74cdde89a374e144127b1a7bd63085e33a28618dfbfe1395c869ebdd8",
+      "price_days": 3250
     },
     "DOV": {
       "cik": 29905,
       "sic": 3530,
       "sec_sha256": "8390be6428f137ceedf65142a76a027053c178f806f7dec9ab88375404378cb2",
-      "price_sha256": "c609243ddbff54d215de076165cd46d47c4f32dfb36fa56fff292024956eebb8",
-      "price_days": 3229
+      "price_sha256": "b3f19ee1598c10d470a692ac3b06fbaf68c5b54d4bcfc3c11d1c2760abd54575",
+      "price_days": 3250
     },
     "AME": {
       "cik": 1037868,
       "sic": 3823,
-      "sec_sha256": "8a1f593d3101b4530831d0fb0f37784796810616d3d50a9047a60b80fea4761c",
-      "price_sha256": "415ff8e76f6112b0f98f14b75cb01265e91d89ee957c61cee2f595fd12b57153",
-      "price_days": 3229
+      "sec_sha256": "1a8710b0eb74471f0d5bd178d8f7a0cea09347ec72ac1760f811444d47ccdf3d",
+      "price_sha256": "d42be4addf7cf6130f8d8617112a3cffec9a0f83fe2203c803136c82d031c31c",
+      "price_days": 3250
     },
     "XYL": {
       "cik": 1524472,
       "sic": 3561,
       "sec_sha256": "9c8d47831be36e140ebd9dc9e987f4dd3f1b81ef8668e4a01427338fc029df4b",
-      "price_sha256": "91c1d29eb3f493958420f0cac473e7abb66d9cd0528dcbe75a5dbc5348b02c15",
-      "price_days": 3229
+      "price_sha256": "37313f00f5cc95e9f3ce71a3b98a7582e647735f3ae2c902d3b3af602721a697",
+      "price_days": 3250
     },
     "JCI": {
       "cik": 833444,
       "sic": 3585,
-      "sec_sha256": "3c0ad147e5626029fe80ae5e25c85c43cb27a4b1f2d620a8e1b4e6e896fd910f",
-      "price_sha256": "63d53a28d422aac8b066fb46bd8fcd2d660a5360f3fe7c3c20a0bd7e8ea7835e",
-      "price_days": 3229
+      "sec_sha256": "c4174c72694a2b49d62f3c8965dda4a3505fa5ccfb29b670193e9caeb51526c4",
+      "price_sha256": "a59cab3cbf8b4b2c79dc1280b9da4e739262f114001ef48ac2730f34658ba06c",
+      "price_days": 3250
     },
     "CMI": {
       "cik": 26172,
       "sic": 3510,
-      "sec_sha256": "febe85c161aed592fcb06cca2a6f2446a3769ee07fc12eefec882dd3044db19e",
-      "price_sha256": "503e0e9d19b8fd59f65073e4c6a394776b1f3881ea5fdeea24f81faca9a0fe53",
-      "price_days": 3229
+      "sec_sha256": "1ed2cf4f4734876ae16db0f19431cf8e0d62534b76d10443ac6428753b111449",
+      "price_sha256": "a9afe3640250aa8ac34e79137f51d6ee871469a9b91a4156151d89896846cc4e",
+      "price_days": 3250
     },
     "PCAR": {
       "cik": 75362,
       "sic": 3711,
       "sec_sha256": "175b5d91142bbefcd93dde4e72eba7c09cad99aaadb2fdce31da70a4a91b87f0",
-      "price_sha256": "2be8ba3e92663a944fe74afe330d467d8a65316c7d4cdf351e7eba53f012e9c8",
-      "price_days": 3229
+      "price_sha256": "1b93f5af8383ee3ccfc1a8e3b3cfc495d50d936c52bc517fdb08b7113fb22030",
+      "price_days": 3250
     },
     "ODFL": {
       "cik": 878927,
       "sic": 4213,
-      "sec_sha256": "cfe7fd09a23eb4d6d7bb463f37abe15444151e095b394a457b7e41b69d6f3046",
-      "price_sha256": "9dd27c4765b9b5abfe1b6ac6cef4e160bcac19c438e58246b2c7f9d3c5d165b0",
-      "price_days": 3229
+      "sec_sha256": "4913d926755a3f9f843db8ed171ef3e223a89d0ee3b9319f437387886151cee4",
+      "price_sha256": "afa049e07ff474e6aefbee5efcbd1d4dd7576c3461d7396e815bfe583dcc9d55",
+      "price_days": 3250
     },
     "JBHT": {
       "cik": 728535,
       "sic": 4213,
       "sec_sha256": "485ba42ec13e72c37aec5b7d83b50bfef69044f84aacf9c38f6da366fe800762",
-      "price_sha256": "fb8ba5d6701e10bc0a8724b8b5a8c7d374422f4748326e1f10b4cfb3ec8d8e49",
-      "price_days": 3229
+      "price_sha256": "5d32eb616c60aba41370c159cc98de2bc891dfeb9cd6c85a1d6d34691300fb4e",
+      "price_days": 3250
     },
     "EXPD": {
       "cik": 746515,
       "sic": 4731,
-      "sec_sha256": "19281891caa89fcfc469369498a89e7ff9ea37fa213a76e73c5a00d4c58c5b7d",
-      "price_sha256": "51d6c30dbe0ce133c4ba5547a8ac20194a9a11569edcf07482e818143cf8cd39",
-      "price_days": 3229
+      "sec_sha256": "0deec8f0c84f8a47f24c5fe90ba109246a42ad09319e5316f8b627580bdef4b9",
+      "price_sha256": "5cd08c0ab2068cd4c894691aa6a9e81f3af5126a89d7ebd24d663ecbac8bbf6d",
+      "price_days": 3250
     },
     "FAST": {
       "cik": 815556,
       "sic": 5200,
       "sec_sha256": "4b49d6f2199b5a4a558d808ddd14e97773606885631f81e1b6a5c8c93d9f75da",
-      "price_sha256": "9a29c5e73d0f2067a1434194e02b847ebd9fb35394781935fa339e9fe82325d6",
-      "price_days": 3229
+      "price_sha256": "beca0a0d49e495b23f2933cea94d4d155a276b12b843cfc45261f1578de1e49d",
+      "price_days": 3250
     },
     "GWW": {
       "cik": 277135,
       "sic": 5000,
-      "sec_sha256": "8d3ec595bc350ee93c25f411d8403337bf3535f81f761009d232be61774bb52b",
-      "price_sha256": "383da65eebcf916b738a78143244c6c62c770a2b6b46655ef8ebaf7a6b232054",
-      "price_days": 3229
+      "sec_sha256": "782706ee47b27a93f356d229fb32c963543e3a12ae9dab9203e68c2ed8da510c",
+      "price_sha256": "9c74de22f4ea91946668cf5d5643ca56f55391f24a39469e340947d38000fa08",
+      "price_days": 3250
     },
     "URI": {
       "cik": 1067701,
       "sic": 7359,
       "sec_sha256": "79e2ce1d675e620c256486b2f00c9601f2ea80ee3943dc56cfe5ab6677794ccb",
-      "price_sha256": "3b1945a501734aa6796f7252278c50020d1c8faeaa5f6b3ee117ef8ad8fe6be8",
-      "price_days": 3229
+      "price_sha256": "0b9f66cba004be257caf9b1f4072721385ebaba379fc6ee4c0ddd0bafc422df9",
+      "price_days": 3250
     },
     "CTAS": {
       "cik": 723254,
       "sic": 2320,
       "sec_sha256": "676c90f6d174ea10925855beffde187c19954cb8efec5116fafc7c309368b989",
-      "price_sha256": "8e2d9380262c9fa0eb19fccc732e53a0b5f2a7e28191166159e9d73a2e33913d",
-      "price_days": 3229
+      "price_sha256": "2a2e72d46bed1298cf2b9e7fae2db04d9d0e47e6e28b81fe90bbe69c5d6464bb",
+      "price_days": 3250
     },
     "RSG": {
       "cik": 1060391,
       "sic": 4953,
       "sec_sha256": "9496c83cf52613db5e8668ca4c0d01862df32e104d52a78bd2c180f046e23d5e",
-      "price_sha256": "9076fb0424873f4125f57d654043f67f644df6884bf22448e1fd7079f699e007",
-      "price_days": 3229
+      "price_sha256": "dcbd2c9ddad529241750ba743e1e5dfe5ffe844ca57bc8085350b8749c5c61a1",
+      "price_days": 3250
     },
     "CPRT": {
       "cik": 900075,
       "sic": 5500,
       "sec_sha256": "d8c1f5ac87b382d000a16a94a38f90e45df83a739f56328bf6310362b86ce06f",
-      "price_sha256": "457a4be8591bca0ab8f0f6219bdacd3c359fc3f3ea01a5b27ed4e2e149a36d03",
-      "price_days": 3229
+      "price_sha256": "3001349ddbbb9601e971d6b822d4822027a5ec301345043236d11564f0e9ac25",
+      "price_days": 3250
     },
     "LHX": {
       "cik": 202058,
       "sic": 3812,
-      "sec_sha256": "b08ec6a5ed85b9022b35eefcb41f71e747c706f0d371fa3cea1439c41ec196d4",
-      "price_sha256": "0c01c89679cd18a979bbf96be7a01f6bc840417f8304b3b821c1826098a7432a",
-      "price_days": 3229
+      "sec_sha256": "1ad218fa34b3618900cbe3758bb0efce217de5260bbcf0a7f43f26dbf2f278c0",
+      "price_sha256": "08802b09f0e08be89e9648bd57c577c77ef5e4860540128cfde12e1fa63d34ab",
+      "price_days": 3250
     },
     "TXT": {
       "cik": 217346,
       "sic": 3720,
-      "sec_sha256": "51c2c19a6c0804197ef72e964924ac3992672f3bf75477b9ad0cea0068c49f35",
-      "price_sha256": "5626934416904ebb9d25b333a1c76e9c5e0f432708065f083cd1c64e733ed17b",
-      "price_days": 3229
+      "sec_sha256": "00e3e23a2dcdf24f16701cef75d6bff63b120fc48bc0db447cf9c8d6d3b0a727",
+      "price_sha256": "2fa15572c1ed7370bc142c98b71ffcaf03637fac9e8310dbc71fcd82829a8d36",
+      "price_days": 3250
     },
     "TDG": {
       "cik": 1260221,
       "sic": 3728,
-      "sec_sha256": "74a8d46bf913c5464b41d705af26fc749725d4375dec095885d3053603bdd9d9",
-      "price_sha256": "107931b01aa18290b73d1750d0e97f41cb856e278ba6a60bd5a6a6d6dda9d6fe",
-      "price_days": 3229
+      "sec_sha256": "b7274fecc041af37f5255baa597d6889f52e35e82854009010704e12e1dcab3c",
+      "price_sha256": "92c16ccbc3ab34937aa29d7a8e836134f3e3bfb50eefe96ca09cef0a4a216e58",
+      "price_days": 3250
     },
     "SNA": {
       "cik": 91440,
       "sic": 3420,
       "sec_sha256": "a58d7ce09df62f8347063499fb4484e1f43d66f393882a7bfd0ca2664b3395f7",
-      "price_sha256": "c23eccf8c7ddcbfb220b91b695aebe22650cbe0517e699bdb0470ee00069ac7b",
-      "price_days": 3229
+      "price_sha256": "d1d5369e2ec83c6b968eca5978ef6618ea777101a19e0a71e15169253d828771",
+      "price_days": 3250
     },
     "SWK": {
       "cik": 93556,
       "sic": 3420,
-      "sec_sha256": "63a55694d2d46597c3e460e71c41164115e3b96dd585af6150863b099611b476",
-      "price_sha256": "ff0a173cd4a1d0bad53c126318ff15d153f9786e70c41cbbba2cb1f138d4759c",
-      "price_days": 3229
+      "sec_sha256": "396b3d84f5494a6498c8e3c15fcf819cd8a2c9d9fdb86204f96fe285109f68e5",
+      "price_sha256": "0bc01227a3f6308b3ccfed1886b10fd7c48ad2392fd4c3524422f61889691627",
+      "price_days": 3250
     },
     "FDX": {
       "cik": 1048911,
       "sic": 4513,
       "sec_sha256": "2d6033b0ba4434bb71d5eb31f4e118ebff1f1152e181694d4aac8efd258816b8",
-      "price_sha256": "c258d3626a54b4b0d8f51559240de3562ba33774dc00b4afb10a4c0afac5e873",
-      "price_days": 3229
+      "price_sha256": "fcec180d0349814a69c181f53e1346b4223bcd2fd927fdfda576f3aacbe6ce7d",
+      "price_days": 3250
     },
     "DAL": {
       "cik": 27904,
       "sic": 4512,
-      "sec_sha256": "1fc76c7cfaaf40573ff026475ec4e2565027fda09b7a405c2c126977cbd4efd3",
-      "price_sha256": "b0e6fe9562003c3e78b314af557286ec586d809811844a170502cf9c5ffa1b33",
-      "price_days": 3229
+      "sec_sha256": "08a05d5964c562d66d720308669e646ae9c84b3cacb5b467c59b9db1947e04ba",
+      "price_sha256": "596e668f702a1ab0aec265da9eb4abd38a525abbf48872cbf83478bad845f1d8",
+      "price_days": 3250
     },
     "UAL": {
       "cik": 100517,
       "sic": 4512,
       "sec_sha256": "101840ea02f81817974e0ef31a52eb7ad0f28185ec8057063f9f103b5a9471e0",
-      "price_sha256": "935cc6826262ed939082912ee7328707de06e5205d6266e5aa0011aa556c91b3",
-      "price_days": 3229
+      "price_sha256": "0db0f1a6482dd8466e9e40a1b62ebead71bf4b43761df3c6085b11c2fb5aa22f",
+      "price_days": 3250
     },
     "LUV": {
       "cik": 92380,
       "sic": 4512,
       "sec_sha256": "1d6503344364d624931047a53450e85a668b6f7f7b94295c24ee624320756033",
-      "price_sha256": "8336313a66c53ac21a416978c46b3704ea1142f5210fc02120f7c28750760cbe",
-      "price_days": 3229
+      "price_sha256": "1b43e8c3962b0156806059f7acaf83bdb40977a728164649d743a7785c99eeb6",
+      "price_days": 3250
     },
     "ECL": {
       "cik": 31462,
       "sic": 2840,
       "sec_sha256": "2e70dce750294cadaabba4ff96b04c9774d29050442107417aac334c83de4986",
-      "price_sha256": "0db318cb08defd74055939fc22835f7ca3e7820262b3be65cdb9d9bb114037f1",
-      "price_days": 3229
+      "price_sha256": "f659f7e5dcd3c4c3589ee906cd52cd8f401d6acfe4ff7eb8ca061b4328834f9c",
+      "price_days": 3250
     },
     "PPG": {
       "cik": 79879,
       "sic": 2851,
       "sec_sha256": "b4630cc7bd7a453a39b4e2365dd217310c7f51458fc0f0d8f7afa77b861f4ac1",
-      "price_sha256": "5e4b8ebca8446e5ad6701eadc0e986a9275907d7aed371aad536a6a2bdeb54ef",
-      "price_days": 3229
+      "price_sha256": "a211d7b804b8766343630a70486e164c16164ea7a3c58d869092981835a41406",
+      "price_days": 3250
     },
     "ALB": {
       "cik": 915913,
       "sic": 2821,
-      "sec_sha256": "5cd3ca4cf5c31719acb1e076eff8056e414212076adbd68b05da1b6bd65b57d2",
-      "price_sha256": "ac37eaff7e005b0ba81264b9cd170e87c88d59e4903e66f46f1f84ee8a19662f",
-      "price_days": 3229
+      "sec_sha256": "ad660babec3a033d70547f3b90e731fba965a837926e7f47d5de508534f3d0c7",
+      "price_sha256": "6007f134f9fa2ff28d05b7c26c00f44801157f48e569aef89c0cf0500094e9bc",
+      "price_days": 3250
     },
     "CF": {
       "cik": 1324404,
       "sic": 2870,
-      "sec_sha256": "a17d78818af617b7046483b5e76f2a85e1bf6a960c21a6f598ba0ee8d33d48b2",
-      "price_sha256": "190c2d89a1c90be5bfb1288a7cc55c30ce10edff177f279b52d8b1240d49eb66",
-      "price_days": 3229
+      "sec_sha256": "8a761a6287236f6ce2b97f9658baf64224b11ce2cd2729ffa579dc91ccc36069",
+      "price_sha256": "41bcae09cd808eb7dd7b190720147a890c9739e1e8c299e0ea1cb485bf748b1a",
+      "price_days": 3250
     },
     "MOS": {
       "cik": 1285785,
       "sic": 2870,
-      "sec_sha256": "81961120680bcecc68f72fdf37219002dfb1e69b1fab6f3063ef9ee375feee90",
-      "price_sha256": "408309c8e4e1eb1091e95db4715e63a4ed6d0aa66b44a6555c3e5ba064fbe4a8",
-      "price_days": 3229
+      "sec_sha256": "800981760034225703e3f5133acd90caf8aeba1c7a976b71b8c77bc9040ad809",
+      "price_sha256": "36c52eb205eda13df237feab2741812a40a0b839de33f9c41a98d917fc6432a2",
+      "price_days": 3250
     },
     "VMC": {
       "cik": 1396009,
       "sic": 1400,
       "sec_sha256": "f21a0a7b057ed607b28fca5394bcb8bbbad4d1c1b2e59d059f24c6dc8593e14c",
-      "price_sha256": "6627ab5b3d91f84c8cdbd1dce6bafd816f69c5f379ba0621cba8218445721919",
-      "price_days": 3229
+      "price_sha256": "4a824598852dada2c7d424f254731a019773aaaa7cfe6c208e033f4411e3c14f",
+      "price_days": 3250
     },
     "MLM": {
       "cik": 916076,
       "sic": 1400,
-      "sec_sha256": "661148956ef2ebbd1186248565de5e7c432ac61be4b647bbd82f49b82f7917f3",
-      "price_sha256": "6e8676737fe06fde8c903f82b380fe88bd06cd0fc6d40bf767adaf4c430d9aee",
-      "price_days": 3229
+      "sec_sha256": "fbad1f9d43e7ff50c30e2b08151f7f2b7e31437ec349feccb768806a1ba4afe0",
+      "price_sha256": "63eb94c49e4fbb4b2e96dd92875889011ce513af1d938f97b2ad4bf056ed9194",
+      "price_days": 3250
     },
     "IP": {
       "cik": 51434,
       "sic": 2621,
-      "sec_sha256": "cf67a703e8b724e484e37109a20dac6c11705d2a7ec62c22f00ec42b5ab53107",
-      "price_sha256": "905e78513eef9142a65ccc9d85e43993ced0aa1a094a42499f955ef442f7d810",
-      "price_days": 3229
+      "sec_sha256": "f275d7b0302d7945198de128259ac2c0b45ff963df0e1812bf79ff9295c7e083",
+      "price_sha256": "987177681f8d0d7e0506cea92a145bf5bcb7e70db3db2886a5b5d37939e48b3f",
+      "price_days": 3250
     },
     "PKG": {
       "cik": 75677,
       "sic": 2650,
-      "sec_sha256": "38e773e6abd23b37c1b3a772902b2adb00173643d5fde1103fbc1c333ee938f7",
-      "price_sha256": "90c7903b99e9152c6d68dcbeec08f91be04b19d83b6e7e3f329b9fec441d5f3a",
-      "price_days": 3229
+      "sec_sha256": "57264bed3cdbf4c1c90e4892d2ead5c8acf1d9e0e6be39c4bb443562f399e20a",
+      "price_sha256": "29635e8e8f19cdc6ca7dada8e5a7331aea2a9cb83d59fe7f6f12c0273ef55908",
+      "price_days": 3250
     },
     "AVY": {
       "cik": 8818,
       "sic": 2670,
-      "sec_sha256": "6387595009294d51ddf0917bd6dfebe06523f55fc359bcc96f4776522b77fcbc",
-      "price_sha256": "b5ef07c1ca11045a2cd265342cee30526afe893798ddcbf9f0f18df5b0be5f10",
-      "price_days": 3229
+      "sec_sha256": "3e67c2dbdb5e797f3794910b62dd3438e836862513789e95b3e07b8041318b4e",
+      "price_sha256": "5598636b85f5b01262beebdbb601f73eb89c1904e34a54e920621370e05a0286",
+      "price_days": 3250
     },
     "EMN": {
       "cik": 915389,
       "sic": 2821,
-      "sec_sha256": "c142de84bf4eb5762b6d089408255112ea4aaa2cab316f822209d09d229b8548",
-      "price_sha256": "c917957a1a0193e9a62a3ffa8d6bbf9025e5ea1f1f1c4b25c6ec5815f891931e",
-      "price_days": 3229
+      "sec_sha256": "466bbc577ba46d977feed0f23610d5113bdb6b00fb1d8887c50da4c195c9b6d7",
+      "price_sha256": "b55655a917e4dbde637c3970ecd004b96c7f4909e439de5d2cc8de535929b52b",
+      "price_days": 3250
     },
     "PSX": {
       "cik": 1534701,
       "sic": 2911,
       "sec_sha256": "02eb06ab4e8ee39f1e46400ead103eeee7f158ca19a0ae956e749430498c97a8",
-      "price_sha256": "cd0004e88a22c8b14ea6bb717f6ab46a2bcc15977f038e760aca34235ca2d348",
-      "price_days": 3229
+      "price_sha256": "dccda89562ec48e129305bd2a22cdab7b6742dfd4e8df8b3633bdcce43921318",
+      "price_days": 3250
     },
     "DVN": {
       "cik": 1090012,
       "sic": 1311,
-      "sec_sha256": "7ccaf0b7dc92d898ebca44247d00321a5af90be6df04208f46a9a7db977b9b20",
-      "price_sha256": "e66b6cab2f7d115ab935a1acfdc1a6c0c1a1648d36c300cba6916063729a3839",
-      "price_days": 3229
+      "sec_sha256": "7f6f48f01f3e2ba5851095ad5e1c080e2767d8db0f8c1215a49d17692389fd95",
+      "price_sha256": "c8daf0c39ecba758f6d9bacb50a1dff25fbfee3edf3accc9b5398dd22aeaa7db",
+      "price_days": 3250
     },
     "BKR": {
       "cik": 1701605,
       "sic": 3533,
       "sec_sha256": "847066a66b2d2f5ae769dcb854315a70b9539c4075df62f4088bb29634572d19",
-      "price_sha256": "5fedacadca815e8e1d60f80ba635d5a9ed707867f6e9e20015e0fd1a42ae0ace",
-      "price_days": 3229
+      "price_sha256": "cb024ea956ef77e41cd6532151b31f7bd2067706397f00579720fa876a1d78ae",
+      "price_days": 3250
     },
     "CMCSA": {
       "cik": 1166691,
       "sic": 4841,
       "sec_sha256": "15b8f34974b7b4ff6884981e4dceebab446c7db663a5fdfa9ee0075dc3decbb9",
-      "price_sha256": "4c524747d999c628a24c39d3a8f60b403350dfe9a252a2b96f3b1fc7045a84bd",
-      "price_days": 3229
+      "price_sha256": "d2e3728a54bc514d5c1fb245952bbc4728377fed4bb82bac16b4b766491da48b",
+      "price_days": 3250
     },
     "CHTR": {
       "cik": 1091667,
       "sic": 4841,
-      "sec_sha256": "57117166ffdbd8ad488ad0dda5cc92a3645da7fc957c4e4365cadd123bce0421",
-      "price_sha256": "d81fd6a5b885dd13b40aab1e25115ae75d333023d35411c4f233da8c5a7d167f",
-      "price_days": 3229
+      "sec_sha256": "d1f58b3bb3351166a6c1876517d75cdf7e89f9b8a028d482ab628280883e5a36",
+      "price_sha256": "8758edff1011df5c1f82c75009220708cffa3092e0fe2235cbc0eddb3ad19b4f",
+      "price_days": 3250
     },
     "TMUS": {
       "cik": 1283699,
       "sic": 4812,
       "sec_sha256": "37c19bd2a568588477360bbc93987a1e5e1f50a132c6e52c556c4003a0d60bc4",
-      "price_sha256": "2b725c4b6aa5a99de75798aafb517e4f2af12933e3fd805072d93a9d4ee1c230",
-      "price_days": 3229
+      "price_sha256": "b448bdd97a7c8b1504e1cf85514640f4b08e39518bf248809ba47d26f5e46bf6",
+      "price_days": 3250
     },
     "EA": {
       "error": "ticker not in SEC mapping"
@@ -1610,247 +1610,247 @@
     "TTWO": {
       "cik": 946581,
       "sic": 7372,
-      "sec_sha256": "e3358efb285aba62ca9e2c073849ca6411f9a0c04599048a118dde0ab2bb0e07",
-      "price_sha256": "c879a52b11659cd978ec0ea5fc5bb6d88f3d5b6a897d982beddd59b0139d6b34",
-      "price_days": 3229
+      "sec_sha256": "cd0eb49c1e2ec26a189ea7d7b14fd93d1480548f2600ab2084b2afda47419409",
+      "price_sha256": "15e1846ccd4d7d238b1b47285af41c497a6645c327e84903cbc8b5df8d6bf6b7",
+      "price_days": 3250
     },
     "LLY": {
       "cik": 59478,
       "sic": 2834,
       "sec_sha256": "72ec001637e16887021c76251eaf05056bdaaf9a4e68ef62316b9be99861dbdc",
-      "price_sha256": "226eae32461b47fac1c1d8f3114c925fd15f595520f368c6585c824280a6104c",
-      "price_days": 3229
+      "price_sha256": "a1fc7f120b3e9f8837f7e524c3dac969137b2e812c2ded338670c62f8ded5672",
+      "price_days": 3250
     },
     "ABBV": {
       "cik": 1551152,
       "sic": 2834,
-      "sec_sha256": "1fa00a2de3a0434fb2ebba8b1678cc379b16dc435a4f3e5c696efb7f9029698a",
-      "price_sha256": "46fe493256f2cedfe7bd0da2ee676712775845095f7e7d16112ce8fc8aebf073",
-      "price_days": 3229
+      "sec_sha256": "6ec0b9f0faeeb8ec745ed192956acb87604fe695b36755173727c0c789411ff6",
+      "price_sha256": "78450d8c7e80d34024b9120158dc468644aac8068f3f9bcc74f0fca501c31439",
+      "price_days": 3250
     },
     "MRK": {
       "cik": 310158,
       "sic": 2834,
-      "sec_sha256": "de2e92301923703e6aee247c42c0cf2f1b741118ebca221fbaa5dc0e47644bd7",
-      "price_sha256": "7c0c3ee4c200969fce1eca0b5e45bffbe0fcd805e5b1bac936fb2eac372d5488",
-      "price_days": 3229
+      "sec_sha256": "b8c8442de6a33be22bd258e1649763fc3cd7f0dd9ed678e77f0f0ce982706358",
+      "price_sha256": "c951973e3cc31e637b55f39c11be1aa00a7bc53239ec3b53b262105f47abaa9d",
+      "price_days": 3250
     },
     "BMY": {
       "cik": 14272,
       "sic": 2834,
       "sec_sha256": "6f5d8ef98f7142e3ee53f4559aa773a4265f795075575fb6fddc8bfb02168b90",
-      "price_sha256": "41cdea7e4b83e989f1d1e5cbbde2d7750a8206af540ede1e3adf49d560e2b45d",
-      "price_days": 3229
+      "price_sha256": "8381afe81949e065ba9e4c3badd12b638a67b66ca7472a3d635e08af763e2ba5",
+      "price_days": 3250
     },
     "RVTY": {
       "cik": 31791,
       "sic": 3826,
-      "sec_sha256": "f45a596a61b554e66a7d360f5a1dc23d1b6e311b51445a0169ead135a00d3ab1",
-      "price_sha256": "7905df519f05b63c9a428e6f51a3b547d880a046358a0e124e6f7a643daa1a75",
-      "price_days": 3229
+      "sec_sha256": "322a824a1e793fa7adb869a4c71ae9df6512729dcbcd06050d3ee351fcded01f",
+      "price_sha256": "c1f9042ff08f23af30fb6d12479cc27b9040f4a1b7ee4122e66a597667b760e8",
+      "price_days": 3250
     },
     "TECH": {
       "cik": 842023,
       "sic": 2836,
-      "sec_sha256": "fb186297274487b25e9aa43d19b5fed006c5b777eb960bc8fb188ae47a9d1fee",
-      "price_sha256": "dec366184b107a547da36e217effdb2b23da8f9af8642669663a7920416ddf7d",
-      "price_days": 3229
+      "sec_sha256": "84aa3576e5069f22390e3d5cea00af801a76b1f4d9700629c9ba6b502b5d11fb",
+      "price_sha256": "1cb4e1cbca8cc8629e2f8830e8825fb85983c8b6cd6646f6f1ae68759f3fba20",
+      "price_days": 1
     },
     "CRL": {
       "cik": 1100682,
       "sic": 8731,
-      "sec_sha256": "22884da0d898a58bf99c4f5d4c2de6e1fe324d32bdaa4d1b1ffb0a2a61e1a4cd",
-      "price_sha256": "f02843d41ceea07e74d9deffe4ac04592f785bd5f52ad1407119150c962613cd",
-      "price_days": 3229
+      "sec_sha256": "1aa2beb466c6aba7cfc3b04dd0355ec703b33d785addcd433d6f6cda3cdb4928",
+      "price_sha256": "bc6f0339ec44dfc23c7df46bca96747b30666f18042348cb859ae875c5c6805c",
+      "price_days": 3250
     },
     "WST": {
       "cik": 105770,
       "sic": 3841,
       "sec_sha256": "0f0ccb5caf9038a68f85c6231ffd7b1583edef2f974f2e51c0d82d12491e2766",
-      "price_sha256": "f98ac96357e7146e8ca21d88396fdc5608f6110add7d5e6780bfed2450245ae6",
-      "price_days": 3229
+      "price_sha256": "5cace82bc689bc4e2283322212511a8c134f538f48e7d4e6b795e784f3e22f7b",
+      "price_days": 3250
     },
     "PODD": {
       "cik": 1145197,
       "sic": 3841,
-      "sec_sha256": "6584a0c4ea0b5c1a6bd593893ae4b27b3d0ac6340c3e20d635b8488d32e2ebea",
-      "price_sha256": "423481e028f5062c14c3368e36f5d76136f81b6866a25698ef2a129c8f2c1555",
-      "price_days": 3229
+      "sec_sha256": "ec5298b9bf1cff30e1d47e37f1fd91791c48944b5a1cb2f60deba7104d5fa28a",
+      "price_sha256": "5bec3f98caf4743dfb575a818f1fd141e8138ba0019e121187c331c99ce6e49b",
+      "price_days": 3250
     },
     "INCY": {
       "cik": 879169,
       "sic": 8731,
       "sec_sha256": "80127d44b7d5d00650869f6b7f89d6622040dd95e916cd49b40a0a4de5f92140",
-      "price_sha256": "062c8cb721010eeb6a9af1be04f754e9a0fd26ab0c1a648aa50c526e42ee2ef9",
-      "price_days": 3229
+      "price_sha256": "fba385ad94c134dda22ae08e33126cda6d8d2688c3417e5e0bf80f5c2e035f08",
+      "price_days": 3250
     },
     "VTRS": {
       "cik": 1792044,
       "sic": 2834,
-      "sec_sha256": "f571b7cae2539ee573b69694e8028858b328b92cb38cc4c27fc4a6082aba440a",
-      "price_sha256": "f7d5d741a74a1c39cfb79fcc8a21b75499afdb1469734857c27c0bd4b07188e8",
-      "price_days": 3229
+      "sec_sha256": "d604630f1fd66ec4129e97525f8d1bfe5de16dd94505b2570550e07ac6e6af2f",
+      "price_sha256": "9654def49cceb7a1e5f48fb41860de532694cc94b1507596cb8235b48f720399",
+      "price_days": 3250
     },
     "HSIC": {
       "cik": 1000228,
       "sic": 5047,
-      "sec_sha256": "50148e36e397577fc93db58179bb339de4eb49591361390427b10df5e6e9c4e4",
-      "price_sha256": "df6d744fe02eee0ae204f701bbcec677c4cb69240a335e478ee3a662e9eb9342",
-      "price_days": 3229
+      "sec_sha256": "2d06103449d4536e0bbe9c13243ea12802cbb23a6c21ca84169e54ffb62f8749",
+      "price_sha256": "9d328c2ef1349090e1181bcc8ea2667a35ade9757134e5798e8bdd0d1b4c087f",
+      "price_days": 3250
     },
     "DVA": {
       "cik": 927066,
       "sic": 8090,
       "sec_sha256": "d5869356de208fcbbbdedb3bd0fbdf7d1c6127ab62db147e33072ed1842182a2",
-      "price_sha256": "5bb6e579008480e0b9b922d0da5532f6beb538e286015e6ccbc0c959b21171e3",
-      "price_days": 3229
+      "price_sha256": "a08bb7a6b72c566bd9f287f7bfaaa6171ec3d68df08052515f604cbd9c0dc743",
+      "price_days": 3250
     },
     "UHS": {
       "cik": 352915,
       "sic": 8062,
-      "sec_sha256": "28b3be74d323b7cd7c28559ef0b22713d4354cb39b348fd66abc292bc903b1de",
-      "price_sha256": "5a3f3f2d2ae9a381ea0b35e2500be2bbfdda97ea61ddb2b061baa996ac29c9b3",
-      "price_days": 3229
+      "sec_sha256": "db2fd9343474d4964e34d336884f61f3fc500cafd4b42fd526044cad70cf1dd8",
+      "price_sha256": "80e05b07bb6803625c728ca8b93354a1f32bc9ce274ce7df54d15d2613974348",
+      "price_days": 3250
     },
     "CAH": {
       "cik": 721371,
       "sic": 5122,
-      "sec_sha256": "194e5c99b43f403ca00a341eb7f330b5343e481f1d31148aa68f7f10bb6dec5d",
-      "price_sha256": "ae5d098ddcf27f8d425ad3f34a9fc0049b58156ddb1ca7864de85f902a76e308",
-      "price_days": 3229
+      "sec_sha256": "d168e51953229a391e05371284220984cc69a5adb96b8a5ae986fae667ec3c6a",
+      "price_sha256": "2271b6ea77000807ddbc7b47ece63d4d23ebc80d3f28e5c26678864382f15a49",
+      "price_days": 3250
     },
     "WDAY": {
       "cik": 1327811,
       "sic": 7374,
-      "sec_sha256": "c953cbd3b65fdf9bab67f221d23190f77a9e8df6e1e14f38dce8c1d02380a71b",
-      "price_sha256": "11d945299d0a0b44c8268fc58e5faeb44c14793e8235274e22b6bbbb2e2481f9",
-      "price_days": 3229
+      "sec_sha256": "f3ab5b80cb55104226db9a2a3697a89d50956a3e4e4b88e8f74d8f2f87d9d6e5",
+      "price_sha256": "e70bb23983601cfec815cbbf63423a723a24e201ad9fc8603cca6bef50cccc79",
+      "price_days": 3250
     },
     "CRWD": {
       "cik": 1535527,
       "sic": 7372,
-      "sec_sha256": "a71a92f1f11bd3032271ca55be7a7770a96a846ec809f925829ef952fd5f3fa1",
-      "price_sha256": "7c286521d938fc2a89450b4c2cf3c6080cd181352097be3d6c7a75c86430ba0b",
-      "price_days": 1860
+      "sec_sha256": "548a35b1b41837c602b93c13d7d3b7ede62aef1ed15a943f543aa00aafd82ed8",
+      "price_sha256": "3da7ac31c29c6e5844bb473cb0b3bf95f9251e6f213da37272e6c3ab540b60da",
+      "price_days": 1881
     },
     "DDOG": {
       "cik": 1561550,
       "sic": 7372,
-      "sec_sha256": "d3c4561fd839e25b1cde245ff3ca1f821b2a70e70d34688c5ede40bbc0f600a2",
-      "price_sha256": "dca84403d259e72a389d69e33fafed1b766762e6d6f9e617bcef68522ef9c3f5",
-      "price_days": 1791
+      "sec_sha256": "fb081a2414449772b46ce0ff959acb927a0945b160f2b100b567a32b811583d9",
+      "price_sha256": "1d57c4e62d1f109c0b591b6a0d3594ad70ffe3210f276e21df66b463b83cf92e",
+      "price_days": 1812
     },
     "SMCI": {
       "cik": 1375365,
       "sic": 3571,
-      "sec_sha256": "039172a7eec0fe46077ce444eb12280a0e625f5cec313c058903ec7016d82794",
-      "price_sha256": "0797836b7e4c77624fc89cf2088858c6185999c3c2a784a83d5251d5e475e7cb",
-      "price_days": 3229
+      "sec_sha256": "604122b3f2f7cf4e7d1d0e1a8f0721d2127220622ac965226354af16ac593c7a",
+      "price_sha256": "e973ab85e078bb50236e4b7a31302f093533a4ee3e30cbdade75702f0c8e63ea",
+      "price_days": 3250
     },
     "ENPH": {
       "cik": 1463101,
       "sic": 3674,
       "sec_sha256": "36ff47ed471f1b56691220f9b3e344cc42529058e2736490b7ed2ccdd008d1f4",
-      "price_sha256": "d3eb546b38419ec8e7f0c33847392555a7a75f2662eda45195f0541b85b21100",
-      "price_days": 3229
+      "price_sha256": "4a147636dc47baf89b8b819044df1ac58aa59a59548983084929c516e1f01ffb",
+      "price_days": 3250
     },
     "FSLR": {
       "cik": 1274494,
       "sic": 3674,
       "sec_sha256": "f06c3b11399700b05057db8a105b3417c4503c2a4db88d2f67e115f7f20d5244",
-      "price_sha256": "736d980581b1e0759f70900d80e03ada8986e7e604ab73fca2b537b2b701d8c0",
-      "price_days": 3229
+      "price_sha256": "05e25cde3a5dc83210d5d145da00f91314d98f74eb9044530e42ff76e9b5b8df",
+      "price_days": 3250
     },
     "GEN": {
       "cik": 849399,
       "sic": 7372,
       "sec_sha256": "55d27dd6328ee1bd8fabb9ced2458578d0a4628c285e26961348ac8c6bd4f335",
-      "price_sha256": "ecca53d516fdf137a0d4fb3aaf8209bbac8c00fa4ef3c8f65100df4e1472aaec",
-      "price_days": 3229
+      "price_sha256": "b8d87450171d387d8c09f22072080efabb7b06a671dadd5cbf7ec3dce83a2299",
+      "price_days": 3250
     },
     "JKHY": {
       "cik": 779152,
       "sic": 7373,
-      "sec_sha256": "fa860ce85f05851552166bac54efec44c2ed2900b535b18c84b6bde3af3fc54c",
-      "price_sha256": "87f4ca16e0cd389ca05d7afa7fa25ebc0a31b50a88c07cc91f696ac80c9d087f",
-      "price_days": 3229
+      "sec_sha256": "10a6c2c5bf54fb9de862ed1771fa0e056151dda432712a42627ee90d06867497",
+      "price_sha256": "5492fb3c03cd2d022d9789344fb1c199f2b6bcadb92bc949ed019080a4ab178a",
+      "price_days": 3250
     },
     "BR": {
       "cik": 1383312,
       "sic": 7389,
-      "sec_sha256": "578d04e135e12e49db7950c9c720062b477574a6d9e4fc069632c0b94a84a0ad",
-      "price_sha256": "5e196a2d2efd636e1c66e039be3346b144811eb3fc49298123f12b05f84a01ca",
-      "price_days": 3229
+      "sec_sha256": "d8bbb40eb99ba7d4f5e64ed90dd98038a7562398a95351f2d02227c3391db2bf",
+      "price_sha256": "73277550b2c87e5daa5fe47c9ea1ea8b94c9e2a926af0e0b2b3666c6f6ec5342",
+      "price_days": 3250
     },
     "GPN": {
       "cik": 1123360,
       "sic": 7389,
-      "sec_sha256": "dccb532d14d0be99767d5b58f18f91b0b6d6e79211e8dbe26bc6cd9ce7adbd7e",
-      "price_sha256": "14e87083ca9b5e7e32d009249e289197443f2328d400c7c97c8a632885f209cf",
-      "price_days": 3229
+      "sec_sha256": "d3928e29f3438de59bf3b30f2daeb4dc742494b30be03894dfcaff0e286107a3",
+      "price_sha256": "a8f9a0bf957414bd4243c09a5c870fe5d5921a1ea30a995077423fe4e51ce40d",
+      "price_days": 3250
     },
     "CPAY": {
       "cik": 1175454,
       "sic": 7389,
-      "sec_sha256": "0489e4601d317a5f7dd115e6517947abce1e06ae809cc551dd6438ff4e4ca11b",
-      "price_sha256": "49af6daccebbf0b81a8db2ff469520ef3b5df6c1c7548991c2b5c1ec8bbc5e66",
-      "price_days": 3229
+      "sec_sha256": "2938eeb50451d5c22e76a05b1e0524fa9ccbf1d7cef66cdc85b87c614598271e",
+      "price_sha256": "c6f19527fcdfb459cbb5c3eaf19304eff2d972af1f3bf83e318ad6953692f8d7",
+      "price_days": 3250
     },
     "TRMB": {
       "cik": 864749,
       "sic": 3829,
-      "sec_sha256": "2778a19629bf5eba804ccf31ae4dd6cac95e303bfd5e007be968535a7133d2c5",
-      "price_sha256": "0c83de0f9be6cfb222d5f216706246664c9f94d2ec7444aa33de2d23e0be0be7",
-      "price_days": 3229
+      "sec_sha256": "023b19668214050b8d488d40e2aa2af062bd18f7d6fefedc61e4933009b16bbb",
+      "price_sha256": "5bc77e3002a60d1968627d24bfeae01810992b7c0ba241bcb91b72ae3a8e3677",
+      "price_days": 3250
     },
     "TYL": {
       "cik": 860731,
       "sic": 7372,
       "sec_sha256": "a6869f8b01dfd86de5bcb8490d37d86432b278eb81b8ea990f4132a9de6e2aec",
-      "price_sha256": "60e3769c3f56adbb6317e5ac9a1db0a686b090f79810e84b5337eda10128a8a1",
-      "price_days": 3229
+      "price_sha256": "b46b7b7ab424bb3aa785c188e58b91c069bde181de460e176550eab16eee2333",
+      "price_days": 3250
     },
     "PTC": {
       "cik": 857005,
       "sic": 7372,
-      "sec_sha256": "35d7f8001e1873d67862c9a42bc8b8683fc38fb7f88e9202f3a63a51575013ed",
-      "price_sha256": "07dac11bb5c8bee81ff8ef480397a9e466a5687e3243fc671d693bf2d50f1f11",
-      "price_days": 3229
+      "sec_sha256": "e992cb24b2ede817a22e7a910d92e019967705ea454bfc6cb081d7797a58ea50",
+      "price_sha256": "18ac5387db4bf32ad83b3ad1466af041fcb50a2c6228701f5e3fa1232a038ec7",
+      "price_days": 3250
     },
     "ROP": {
       "cik": 882835,
       "sic": 3823,
       "sec_sha256": "ece9f67c61024d8355401cb9145e7f787215cb5d7d7f765b11c25e2c27b61121",
-      "price_sha256": "a2e61d71cb5e5fdab613d8bb145f0cb269fb4d9709d5f2031f0a6b6d41681e63",
-      "price_days": 3229
+      "price_sha256": "1e16e430a97697ae39f61a7dc1c8281b25187f1ee4d160eabf0a506a9835b15f",
+      "price_days": 3250
     },
     "GRMN": {
       "cik": 1121788,
       "sic": 3812,
       "sec_sha256": "567204c4d80bc5faa014f1f2b9c5c89b0b2caa81943bea46678c5b72d4854171",
-      "price_sha256": "2212be812700f56d52f7ac06372c9f718e950f214ac39d6dbba42dd96d77e16b",
-      "price_days": 3229
+      "price_sha256": "99ad1abee274b1dea3b244c543e082c7205ad9a8b31217230f777e5c2ee47d3a",
+      "price_days": 3250
     },
     "TEL": {
       "cik": 1385157,
       "sic": 5065,
-      "sec_sha256": "1797fe441ae96b35b5c39c78cdbe7668e293f52cf332cf9b15086a29ed6c67bc",
-      "price_sha256": "981af976c153ee953ace76c15d81342dac19cb095500a134ca06c007cf1360ce",
-      "price_days": 3229
+      "sec_sha256": "4f4c8b4bb32a88b48045000e125c2311ab2f4037c10e678e97817dc1f6265b5b",
+      "price_sha256": "711348b36fdd5028dc578d6fe22a9bc483dfa4d8bd8358194228c203adc26e37",
+      "price_days": 3250
     },
     "JBL": {
       "cik": 898293,
       "sic": 3672,
       "sec_sha256": "5d5a27e3c27c45ba7012d9b885949ac94aa2c4aa58435c60c7ccc068cfba5ef1",
-      "price_sha256": "73d698045e4f0badb3e79dd025994ca0400e5fe0909fca97928b90de6e789a8a",
-      "price_days": 3229
+      "price_sha256": "af30f8e39e08c737f2dbe1d5ccfbfd31c1a35db716e540473b0b1be6f2aa760c",
+      "price_days": 3250
     },
     "SWKS": {
       "cik": 4127,
       "sic": 3674,
-      "sec_sha256": "fe97017d523d23be63ebcc6d002d596ff7e1e00e89944976731ca27b8303c1b8",
-      "price_sha256": "98c19167761ad3d3c05c826482dafeb97b57a0dd6af61aecc43b9a182bcb382a",
-      "price_days": 3229
+      "sec_sha256": "19d4019e53d42dd8b457d2911434fccd6e38ebe0771da6fda281f4a0b3013f43",
+      "price_sha256": "e91e56039353e354c403517920289ed6e3bde3ce19a4f2d56c04037f10928d65",
+      "price_days": 3250
     },
     "QRVO": {
       "error": "ticker not in SEC mapping"
@@ -1858,401 +1858,401 @@
     "EPAM": {
       "cik": 1352010,
       "sic": 7371,
-      "sec_sha256": "a44c750a1468b1e7b44893101e967e06b57bea9d39dfa8e7d8f56f19e856a7af",
-      "price_sha256": "403884fedf675f436b4f17b13a36c775dac4b5da22761af262e8aaee7bcd6a36",
-      "price_days": 3229
+      "sec_sha256": "51517d0bdb018ec962de1d179e143cc460ef3e3b7d9e882d861281dff30548de",
+      "price_sha256": "423369ec6abbf7a9c7eb14dbdf490a5e060a92d7840995d60fc5554238c958f1",
+      "price_days": 3250
     },
     "FFIV": {
       "cik": 1048695,
       "sic": 3576,
-      "sec_sha256": "9cc393aa5c19a2d23f818bb88f381d7437acaeb5863409226daf44a2d60b9a92",
-      "price_sha256": "4f4695c5ccdc169fa3bdd36930e8b4e1c548cd690c414f9e294d4e7ed0061da4",
-      "price_days": 3229
+      "sec_sha256": "bd670c10466cdd2b35e18dbd83ac246e8811d6c58110c21d7e4e4069860f7fc2",
+      "price_sha256": "ea8ed9bcb469928a2cfc7f8973e91da68c247577c807d5666a34268a5ee48927",
+      "price_days": 3250
     },
     "TPR": {
       "cik": 1116132,
       "sic": 3100,
-      "sec_sha256": "f778dc6d6092b7f14f730475c9e1f06dd25e4947852b457f0a5fbdbecb6197e9",
-      "price_sha256": "529d71e190273e9fda4bac592b247b3803f6ce3aebd50753be9f555e8b1999d3",
-      "price_days": 3229
+      "sec_sha256": "4d165f7517b02359551200aa5225a495a12cb91006f3a1174595904142c258e4",
+      "price_sha256": "069b563f28474b23e94036ab1a938acc98f3f77a9386ceea04ca673fdffd2336",
+      "price_days": 3250
     },
     "RL": {
       "cik": 1037038,
       "sic": 2320,
-      "sec_sha256": "9941afcadb20bb4ecf7958fe71a236ff4491ffe74a659b55b7c6737d81217e31",
-      "price_sha256": "0baf3a7fd973e4c2d4edf6f26b200ac36129c88844a32dc48ee80de3ad33118e",
-      "price_days": 3229
+      "sec_sha256": "660fec696166b17059697399699b3369d41fc7a63160e1209e86032c675a2f8b",
+      "price_sha256": "9ad1a69c783c42a51ffd07dd8c26f23cc547dee55ca29210199ce077b469ec78",
+      "price_days": 3250
     },
     "HAS": {
       "cik": 46080,
       "sic": 3944,
       "sec_sha256": "30d3e0f50432c374da4aa0c841c67dd8689f4eb9c8d9d165fc618b36cc1ceeb0",
-      "price_sha256": "0bf81c9cd129d8f4fd63693d40c55f137e82611faf5ec8454d4dda61c07f8b71",
-      "price_days": 3229
+      "price_sha256": "95e778846f937990d42fd6f748ee64da21ce99a19f0418a8f7c794eddc6e1656",
+      "price_days": 3250
     },
     "LVS": {
       "cik": 1300514,
       "sic": 7011,
-      "sec_sha256": "5e45ac89ecb53e33ce49402bb12249cd8d3b52c2f415722ef9c5e548e0f7636f",
-      "price_sha256": "e702251c6d69108df1e7da8d41d93c136985d95da278e94a1f6d7d8c707cacbc",
-      "price_days": 3229
+      "sec_sha256": "0e1cc74137108f134eca0c0e3b4f5fe5491ac5e834c838ddce1213325b07869e",
+      "price_sha256": "b69d3d51ebc1fc9c68a618ae95c869b72b4583dc628a4a460c2dc921cce3f029",
+      "price_days": 3250
     },
     "WYNN": {
       "cik": 1174922,
       "sic": 7011,
-      "sec_sha256": "b7a92484f985e9cf0a17139221148ecb3d48c14c1c2c07d6b919b3951e496786",
-      "price_sha256": "e07251623f79116e433d57b095742ea0f429c06faac7588b6218b74b587b711e",
-      "price_days": 3229
+      "sec_sha256": "8a03b72b6afc197c812eca8f49d86d8c3eb306f62f51b1de2e7d33814f62b263",
+      "price_sha256": "18466ccefa5ede6dd8ddfadbf525cc478a66a4404fe3f76a6066a6083c315b26",
+      "price_days": 3250
     },
     "MGM": {
       "cik": 789570,
       "sic": 7011,
       "sec_sha256": "e58b883e06b1112114ea8614f09b0761534f5b4e08f181972aa489103ec2cefe",
-      "price_sha256": "ffcd513d7789b6a86ba4e04d565da01e86458256d9e29c600efa76fbad3c9956",
-      "price_days": 3229
+      "price_sha256": "95a2c23139ea3f28a8af382d8e3618828bb19f50fe47b31870a5ef4771e9c436",
+      "price_days": 3250
     },
     "CCL": {
       "cik": 815097,
       "sic": 4400,
       "sec_sha256": "c207466469f69d3af50817c174fb9dc501bb65e4d2f64fdd51f2b3a3b9f3e5c9",
-      "price_sha256": "9d36fbb7ec7aa4e01c0a09d8ee54d9379fc380c8cbc769a7cc118cd8d1e89007",
-      "price_days": 3229
+      "price_sha256": "8d1355346ecbab14f113a0708ccdf1b618370f7ff8dfb8cdc0e1074c1388b417",
+      "price_days": 3250
     },
     "RCL": {
       "cik": 884887,
       "sic": 4400,
       "sec_sha256": "deb91409d270b8cb379468e4067bdaf7407618e406237a092fcd36e27ce60720",
-      "price_sha256": "1d08b73d77a75f3d13cef9b6e430eff477213569f42c2787c4ee63d25ff32e20",
-      "price_days": 3229
+      "price_sha256": "cfb07b49c7636d586dbe9a6da6f895abede8eb8c6c534c662b1329647e2635f7",
+      "price_days": 3250
     },
     "NCLH": {
       "cik": 1513761,
       "sic": 4400,
       "sec_sha256": "1f27ce5be4f0a30dd72a3a2865f022a1a92f585cc512ad533544224b3f3b0fbf",
-      "price_sha256": "a2ef0c438139d012f9313e71ab58cceb2303111b9d3524c271658b0986e7a6a2",
-      "price_days": 3229
+      "price_sha256": "388bf47db03f978bcc1bbf6c6e2ce85475b88630eb9a892c02dced95e04adaa8",
+      "price_days": 3250
     },
     "DPZ": {
       "cik": 1286681,
       "sic": 5140,
       "sec_sha256": "e115762cca3f1ac00a9b1fcf7bd7ee7c1cf80343e230647936431c783dc1c8aa",
-      "price_sha256": "6e833f425eabadb4d11c878012dc18444aa80eb8c5a89d4aea3a441f8f934919",
-      "price_days": 3229
+      "price_sha256": "ee1a3626836005d5f15c99633a45cd38bb0141e034e2ea4f7cc0a8eb44c0c428",
+      "price_days": 3250
     },
     "MHK": {
       "cik": 851968,
       "sic": 2273,
       "sec_sha256": "f39ef51acd193f95ef51b1dda39eb1b9c168f2f8fb9eff0a722fed98669a9e95",
-      "price_sha256": "5effccd6c52d30d985aec516b764ce9824e0ca610e60d57b43ee2813e83eec1f",
-      "price_days": 3229
+      "price_sha256": "46b9a2167db9cb11b9d68d70c641e6a3fa8d2b6ef88e9564ab02ab2d328cccd2",
+      "price_days": 3250
     },
     "KMX": {
       "cik": 1170010,
       "sic": 5500,
       "sec_sha256": "ff3932e7e99787ed492d175706853d9d359dc59a32c31af87ed1c5dafde6642d",
-      "price_sha256": "b94e36c568638c393029833368aa927ed64aacb0652db5ab6c3e8ba5c2762ad1",
-      "price_days": 3229
+      "price_sha256": "1be8e4db63ff09e07c1592d0f28efc203d23d48c14107f51f7e43655565a1625",
+      "price_days": 3250
     },
     "EBAY": {
       "cik": 1065088,
       "sic": 7389,
       "sec_sha256": "371b87340f99c6a666c5a1cb6d74fe332cbbf779e7f1809af0e433ced1572a9a",
-      "price_sha256": "6d592153b1a251521c240ace86eaac4f14af925d436e7b103ca973cb5dc3fc39",
-      "price_days": 3229
+      "price_sha256": "352b389d7c4ca3faa372a3e2337801c26489718e15d73a6fa249490bef591fb7",
+      "price_days": 3250
     },
     "KDP": {
       "cik": 1418135,
       "sic": 2080,
-      "sec_sha256": "ada095aed6af778d3862b9fdfb75376ff216af33de7a7bf7f78f2b0fdd4d4416",
-      "price_sha256": "71ea072c8ed8c69ac62fe8edd674adb48f61a6e1c034f692000d1c7296b0d5ec",
-      "price_days": 3229
+      "sec_sha256": "8508d47fed5d73c411d926c851c29d677244a5d13f3f51b2ea12da02e13a6e30",
+      "price_sha256": "1c6c81674c86c90d8121310b7424557187662157df0c074da80acbb0e8c5bcd6",
+      "price_days": 3250
     },
     "TAP": {
       "cik": 24545,
       "sic": 2082,
-      "sec_sha256": "b05913f55a8a8be2fa236fecd7a816edf05c6211ffe9569eb812d2e7f791da46",
-      "price_sha256": "7c08b8e71f3987d2d3b9864bd1e6409e6c3b13e372118199e7d0dae8bc7e71f4",
-      "price_days": 3229
+      "sec_sha256": "7cc55043ab085a4e2e6c172260e287bfa74649354225475f1f2ed8fa5757be7a",
+      "price_sha256": "36533beed9c59ffc6e6fe1c06741107acacd10cbd1a39b7940137f01c54679da",
+      "price_days": 3250
     },
     "BG": {
       "cik": 1996862,
       "sic": 2070,
       "sec_sha256": "b7cb9530f0308a00f633c18b8ebc9b5e333a08a5e51fe86bc9b346eb995c023e",
-      "price_sha256": "f5f7154d07a48115038c69760016553a8c45bf991c2718a872ca8593bd545c3e",
-      "price_days": 3229
+      "price_sha256": "6ba8d1207bfeedc7dd2698114fd3c98f3479a961b8098223ea4e58430659e494",
+      "price_days": 3250
     },
     "SJM": {
       "cik": 91419,
       "sic": 2033,
-      "sec_sha256": "61d6e06730d187ecb04ff6f4645810dc5bef6b6df0dca9754bc3afcd664503ab",
-      "price_sha256": "103a97a683baf1b0deb54ee2b66a8f59335e2d871ab878582c8fb9c6e18f8505",
-      "price_days": 3229
+      "sec_sha256": "833ec1e626be84e26cff6522e01256dfd56cfced94cb8248ab5856cfa25eeee7",
+      "price_sha256": "e3a15705fda5a250b564f587c2e3842873c355c677fe4eb9cd21f8eb6b7da5b0",
+      "price_days": 3250
     },
     "MKC": {
       "cik": 63754,
       "sic": 2090,
       "sec_sha256": "4512b6af93c37526ee245f356c5867ef2822a185a8bacf8e487f6a954dd6b308",
-      "price_sha256": "4b95762081958ffdf763bab8d49035ac1c3c5d33057786f12d393a6951aad2ad",
-      "price_days": 3229
+      "price_sha256": "3e09f132e7e38b753dcbf7fcecbdc3e9b7a4d417f94b35d5f27de310e7ac9c82",
+      "price_days": 3250
     },
     "CPB": {
       "cik": 16732,
       "sic": 2000,
-      "sec_sha256": "7fe30aa1d0907099e195b1a37f491261e5ed59d466e4174f53215b5f1c345bb4",
-      "price_sha256": "403fd4c407205019ac1920b5d72cb4dd4dcba0f4c5ec0b52a10f44c7135fa0b0",
-      "price_days": 3229
+      "sec_sha256": "b483e3fd094fce5d9a09afcd2b172a08c6e8483cc76649e83f2fd27cd9731a75",
+      "price_sha256": "9100bc2c0cff2a419aed85a0277cd810bb24182c0dbebd85e7594f2d308d3ebb",
+      "price_days": 3250
     },
     "LW": {
       "cik": 1679273,
       "sic": 2030,
       "sec_sha256": "035e2696163c810feaf0d0481d75723992a2c64d4ce19cc17ca8ed053f45c9d6",
-      "price_sha256": "5b397fe56bdc9ea168fe56f580c960d1e1a8e2dbc0e30ccc6eaad6e35e06e79b",
-      "price_days": 2508
+      "price_sha256": "0733c18f117bec261902ce8fb46e60833322c37179920532ff174cb9e0f49bf3",
+      "price_days": 2529
     },
     "WSM": {
       "cik": 719955,
       "sic": 5700,
-      "sec_sha256": "16afd59c6d21ea7be1f7cbaa84e26fbc0ab5d9ea9a4938decf2f3f7077618d5c",
-      "price_sha256": "b524b47c4e678f045ff6d422a978cbf101d4055fa095b48705d942fde0e7ce48",
-      "price_days": 3229
+      "sec_sha256": "3c16ae3ffc77012846542fd70deca4cd4f913a9d1cf8f54984277e5ce3b504ed",
+      "price_sha256": "add01c39b897c4f1c06813064333728f425077c954efc5ef0f2484e0c5c27918",
+      "price_days": 3250
     },
     "LKQ": {
       "cik": 1065696,
       "sic": 5010,
       "sec_sha256": "7e127df758014aa7380ad064d7339f6a92b8c6b75d9a1a70bd54f41f020e886e",
-      "price_sha256": "25d0cc9028567d964643f390a0552b9bfb6843958c03327fe01eca3bb176c765",
-      "price_days": 3229
+      "price_sha256": "829e27e7054482b28cabad4937b8484a57f1f1de120f035c69602dc3ded2a8b1",
+      "price_days": 3250
     },
     "GE": {
       "cik": 40545,
       "sic": 3600,
       "sec_sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
-      "price_sha256": "fa9d805542d450561ff03a35616c4c4d7f8ba4b11d52573399b08ecbb3ba6884",
-      "price_days": 3229
+      "price_sha256": "41d3a881ab1302515e6c40e968a8020149282d09bf03ef8a520175a32cf64beb",
+      "price_days": 3250
     },
     "RTX": {
       "cik": 101829,
       "sic": 3724,
       "sec_sha256": "24494083f9c3c39826a9fe6ce29da4dcd4777701e72c59b507e8e2dd15d15ed5",
-      "price_sha256": "51633e7de63cb01ac38d0c04c176e472d15e862b91d7e3948c3c4563c6f4d026",
-      "price_days": 3229
+      "price_sha256": "c974737c4ea24615a9d90c3b5b1481b8ba1914b786518ac6e1deb1b76b6fd44e",
+      "price_days": 3250
     },
     "HWM": {
       "cik": 4281,
       "sic": 3350,
       "sec_sha256": "efb7515e04b3b23ecffca457a089bee7d554020bd6bb4e6aad539b9637ba1ec5",
-      "price_sha256": "b4dfb9b5e177b2900cb593a316bbaee88e64deec6d78cddb2f333f8bbba9bfc9",
-      "price_days": 2515
+      "price_sha256": "85ec463da37fb11fc2812294509544978167bbb9495eb03830506fcf68a2298c",
+      "price_days": 2536
     },
     "ALLE": {
       "cik": 1579241,
       "sic": 7381,
       "sec_sha256": "c20f19d1f86a5b090d2b6aaea7535d73d798313b49a695deafd630e85d2cc704",
-      "price_sha256": "b5df381636c0da87fff0478e6d685ee15cd6b5fb250f58e2a880e497feecc66c",
-      "price_days": 3229
+      "price_sha256": "76fcbf5ba029998fc1b4bc5e5e10ca510474d1fe0c4864e3d8fcb3f506375689",
+      "price_days": 3250
     },
     "AOS": {
       "cik": 91142,
       "sic": 3630,
       "sec_sha256": "a58dd019da32e0aaa23572a3ccdcd48bf625533ef33d74c1de7d440142d43f86",
-      "price_sha256": "afab0f0b33b5c4f0cb18bc8ee3fff5d0378839a98d6193e43ff4636ec872d3e7",
-      "price_days": 3229
+      "price_sha256": "fd365574cf3165b71a12576d8810c031dd1cdbf47d2c6dbbf1505e128c74c684",
+      "price_days": 3250
     },
     "BLDR": {
       "cik": 1316835,
       "sic": 5211,
       "sec_sha256": "ae5b12c9c15e4b1094188854d29a01e3dafbc1e9140fd7197ab568461339547b",
-      "price_sha256": "8b30c001c526a686400d4cc6457269d16d7b98c1039235429d00afc520e31966",
-      "price_days": 3229
+      "price_sha256": "5078b3f897242111908aee7e655838c1a6a5977d2ae21f91abbe431912f3f0be",
+      "price_days": 3250
     },
     "CHRW": {
       "cik": 1043277,
       "sic": 4731,
-      "sec_sha256": "724c395e56039da1faf5ed15859f2df924a756c654abe07ff2c4192e9be1b6d7",
-      "price_sha256": "055193f88d51c5c0c216ea4e4e13e31b79523cff163201fb7d3583c38505b74c",
-      "price_days": 3229
+      "sec_sha256": "f854c7daf107715a22589bc78f6ec15a419737139346059b3c075839ecc6a2ac",
+      "price_sha256": "dec3f9166cbaf130f63979c2150407f6a864bcd2ed164f8268443ef89b3804fc",
+      "price_days": 3250
     },
     "J": {
       "cik": 52988,
       "sic": 1600,
-      "sec_sha256": "de8c69f98fd5a68a912ec3d765f1f4d086bb0e5ca1ebc9fef2b80358c9b28343",
-      "price_sha256": "d518397b0fe01d822d411425a1232209780194d3e3843da1b57038ebe9f59cb7",
-      "price_days": 3229
+      "sec_sha256": "fb0d023d50551493a66f9b441b3b03e06102bc5221b91a4087bbdf199847c22e",
+      "price_sha256": "9e3470fdc8a36b80d2e913054ad5522207b889341ca90996731ce2968a54514d",
+      "price_days": 3250
     },
     "LDOS": {
       "cik": 1336920,
       "sic": 7373,
-      "sec_sha256": "26d258f25d20ba4a489c4ef0dcd8b311f5a10314c207e675cec67cd20c8d45af",
-      "price_sha256": "f274081452cbed98920b92065dab1fc3d1bec110e6e4a4bd85d16f661daa0447",
-      "price_days": 3229
+      "sec_sha256": "d9c65470cd9e859454f4753563d7567e7e0d59d700ca92156fee2b72e5a18ff0",
+      "price_sha256": "b1768cb229ce270ad2e21fa5e36e864c7c022a4a10d61b9f526329f2287fe4ba",
+      "price_days": 3250
     },
     "PWR": {
       "cik": 1050915,
       "sic": 1731,
       "sec_sha256": "3209aeb6ae940090ef8f4908a9c1c057b4e2d1ed747f602207de61785878a868",
-      "price_sha256": "188bc0577221686001b349d5ffd901ba37512fb87888f8e6edfa879368dbd1b4",
-      "price_days": 3229
+      "price_sha256": "6ca8a017b93ba88943673216af8f2191cb583a245f4356b61a13c24eac0cde5c",
+      "price_days": 3250
     },
     "GNRC": {
       "cik": 1474735,
       "sic": 3621,
-      "sec_sha256": "781061845a296a528e3df9fdc72ff39ab0af04d208026052e842f480a5435cca",
-      "price_sha256": "6764d4642c98232e27d57226bcb494963a8f36ae1a5ed2f513cc19ddee3f2879",
-      "price_days": 3229
+      "sec_sha256": "b1dfa4d14c2e3dc30589fcfb096903c3f869b867a38b28a3cf8aa5057c1ea9e3",
+      "price_sha256": "d6405fbf8d986d17af9bccdf05fcea07c5bde4501c7ca39c5487fd7eb4608ed4",
+      "price_days": 3250
     },
     "IEX": {
       "cik": 832101,
       "sic": 3561,
       "sec_sha256": "9e6a0ba7a9e03f23fc37937badab1fa02b1c00f4dc3574f8a99a12ea6c55774b",
-      "price_sha256": "327b0f9b6b8f8bce2e34f5889b8599f724dc9c75d149527547251d94e1400ec3",
-      "price_days": 3229
+      "price_sha256": "136767c07b18ca54ead644c9073deb6afb4c28672ff3e162b17eeb958dda7552",
+      "price_days": 3250
     },
     "PNR": {
       "cik": 77360,
       "sic": 3550,
       "sec_sha256": "718bdaaaa4dbb773f15f8beb0bbfb4ec85f7c58095a6688bb6ee80faa362dd5f",
-      "price_sha256": "f1414f95893b1ae456dcac329bc2b30aa02175a25664fc108c3fc16e09f32f71",
-      "price_days": 3229
+      "price_sha256": "7137e9a26172c4f3eb210a03de7bf149a41b6e4712a2b2260bcc1694ccbf8bd5",
+      "price_days": 3250
     },
     "RHI": {
       "cik": 315213,
       "sic": 7363,
       "sec_sha256": "ec5d5e41f05b26c4971fc30671a1c1cb140a7e86af6b89a1bc1d63ca46aaba42",
-      "price_sha256": "e879c77562e4c405f15ac9e8522ada6299b5ed8618cc97218e759ba957150afc",
-      "price_days": 3229
+      "price_sha256": "5b1723a0c674da17f7b5059fe942db5972f80791b6da281b8cdebbb2d020d6f3",
+      "price_days": 3250
     },
     "NDSN": {
       "cik": 72331,
       "sic": 3569,
       "sec_sha256": "9782d1eab6bdd78c49f6ab6de3749a577fe54cd33d3afd29bd105474f124eb2e",
-      "price_sha256": "8155ab37d2a98b093c19c22b5fe709ef4f3b49b9fa768a226f8a6b690b4e33fc",
-      "price_days": 3229
+      "price_sha256": "eb0007a242b713c0a4ceff3096a56693a212fc10b370348273df6e521ce06064",
+      "price_days": 3250
     },
     "ROL": {
       "cik": 84839,
       "sic": 7340,
       "sec_sha256": "51d2c2a13616dc72cb7a0bb899210968f61b9febc70ff619b2cf97048abbcdd7",
-      "price_sha256": "15119ea3674ec7deaad19a4b8980a4476002fdb53ee0b25215ed09f139156aae",
-      "price_days": 3229
+      "price_sha256": "89c7baffc0ab79912702db6a634a3272e9ccc9db66d8d8b67c5719d3c3ed35f3",
+      "price_days": 3250
     },
     "VRSK": {
       "cik": 1442145,
       "sic": 7374,
-      "sec_sha256": "7ff151fb537fe40bd72f3e304b894f10371a6edefbbb18e8ab97766dc9fa9e4a",
-      "price_sha256": "17b1de1dd3fd6b4f65d8e57247b89383e7a199f66db08820119a6d5d4f397b7a",
-      "price_days": 3229
+      "sec_sha256": "0d742f95fa1dc7bc670e899eaa682eda2550dea9be39c5a822af934f2b32ab39",
+      "price_sha256": "577a25aeaa8889cc13d4fd00629b7115ed8af0797f6078b3b5763517f206af99",
+      "price_days": 3250
     },
     "WAB": {
       "cik": 943452,
       "sic": 3743,
       "sec_sha256": "0eb026df94883da614dc2dca61103a361bc47302f407a4eb5ca03f02c3c63fc6",
-      "price_sha256": "280948d564a13a3f3c92357097e79fd31b03cad79e9e5b2748a5da305bb819e4",
-      "price_days": 3229
+      "price_sha256": "9ce2059d343cb6634ebf4a2aec3b4610ba57c3d793558883e0340d6425f03f4e",
+      "price_days": 3250
     },
     "HUBB": {
       "cik": 48898,
       "sic": 3670,
       "sec_sha256": "f000f6d6d946646ac30f474ba7936c0fe09f588082cdace8379a79ad15903e2f",
-      "price_sha256": "d43a3368ba3321cfbb76ff96782ce4ab0d5f98eb3842b4bcb1e04caab8e19cd0",
-      "price_days": 3229
+      "price_sha256": "c6155db066fda9e82d0d34160ca8ba4163f5cf130f79417e0f12c74ed2b5553e",
+      "price_days": 3250
     },
     "LII": {
       "cik": 1069202,
       "sic": 3585,
       "sec_sha256": "abc8d16c9593f72f2188411880a614a7a9abfbae98aab207f7f2cacf2f96b5d6",
-      "price_sha256": "3ab7d87694b15f9b3b51bf4a9033d2ea22312459ff98c4d4ebf7b7cd38608b5d",
-      "price_days": 3229
+      "price_sha256": "ed22fc5c7849bc831237791c39f0031e0241d4c4ce00f304b9cb96672ccff62f",
+      "price_days": 3250
     },
     "TT": {
       "cik": 1466258,
       "sic": 3822,
       "sec_sha256": "de22dd94633abf600208e753e8143de51ee3c7f5962fec12b65a27171a2e2859",
-      "price_sha256": "071e560548eba88b35e8d8ab89ad6c53ab1c37c7ea27f5729b19671f3099389f",
-      "price_days": 3229
+      "price_sha256": "152ee948c374ac2d6c8b87fdeafc1cf8c8ca8732a3edac76a95828932f9910a1",
+      "price_days": 3250
     },
     "IR": {
       "cik": 1699150,
       "sic": 3560,
       "sec_sha256": "5b52a2c88f1aae1e9d12cb551ede19f92fc59581267c82b30528a2c3141a0ba9",
-      "price_sha256": "5c323023170e01fd73f288359740fe177ceb769c482d12fa9eb3e67624c2512c",
-      "price_days": 2383
+      "price_sha256": "54da101ee5bf78fafb59d28f28c0692ceeb3ce5887244ee24c56e41f1c83e37f",
+      "price_days": 2404
     },
     "EFX": {
       "cik": 33185,
       "sic": 7320,
       "sec_sha256": "fa133e3ed2ee80a4aee1b4d0377dc8dfe7d245533c3b9a9fab2a71df6f5a43d7",
-      "price_sha256": "b3eecfda4a4783e03cfb01e2029b6315e8c0f1b708644e86b8d9b1355758425b",
-      "price_days": 3229
+      "price_sha256": "3b361326ada7f360e5ef2289f2ddb2b5009ed55cc9517489d81911a53c0fa049",
+      "price_days": 3250
     },
     "AXON": {
       "cik": 1069183,
       "sic": 3480,
-      "sec_sha256": "be850abfbd01dde516d129120f79c82e782240fdcd24df1f27234e36c35f4d06",
-      "price_sha256": "ea5f565d1469be7fd60f14e2f46f24f17eb88361ddb046883ea4d3ff04e1f5d1",
-      "price_days": 3229
+      "sec_sha256": "26c59c6d23e394a33f8f3c4d7e9a9a7e57974900fe18ee90dd9b045ac0c03abc",
+      "price_sha256": "674113e62f6007891535bb0419a102a3f31ace88f705e8bd6d675c1c461523dd",
+      "price_days": 3250
     },
     "PAYC": {
       "cik": 1590955,
       "sic": 7372,
-      "sec_sha256": "588556b7e71a89bf4e8a6ac0b9fed255fc1e5c15953d5c5b77b35778fb5ea3dd",
-      "price_sha256": "ea1a4c49d4de09c3677a6bb11df55704bf08505972f48e719f5116e6c23fbf72",
-      "price_days": 3158
+      "sec_sha256": "1349735a7d6fd6b36ccdf1eec5766623d622b5c83742e9bc82121fbef10984cf",
+      "price_sha256": "9c171240456043e4278ad97c3b55703e8cd0ff6f6bf93b3b8d13d76b50d86833",
+      "price_days": 3179
     },
     "LIN": {
       "cik": 1707925,
       "sic": 2810,
       "sec_sha256": "faeccf860ecf8f18af89c7f059191b0aa900d00645f1a0168b8511b1cbbe1b9f",
-      "price_sha256": "9ad82835663563a108e3ba93437ca037c73f94bb8b88d851fd70be88fa12bc5a",
-      "price_days": 3229
+      "price_sha256": "31513b21c375281ed4883f94c635cd57fce7bc69b7261ab7c562bd279b6a6a75",
+      "price_days": 3250
     },
     "DD": {
       "cik": 1666700,
       "sic": 2821,
-      "sec_sha256": "496efa04b7364ec9f3869e58cdf53fd6fdfeb3d6f75234e3f09c2c408bf165dd",
-      "price_sha256": "86be250636de8bcf40efa60ba639f3f7687768360c3269fe70b1fe65582c86df",
-      "price_days": 3229
+      "sec_sha256": "6378506e1f207a8d0ee88b63280497130963c84d2f72277f7d7c526e50798613",
+      "price_sha256": "f1216d306cc3f070ed4c6f2819a1ba879e8a17870ac363cacc9b85682d3d81d5",
+      "price_days": 3250
     },
     "CE": {
       "cik": 1306830,
       "sic": 2820,
-      "sec_sha256": "b7bfa5a79dd56e28f209fbf81201b4cbcdd428df74e5c4bfe76682848a9619d6",
-      "price_sha256": "8aa8cde00133d79af6b5c5079aefdaee25e9d875e95128c535519b235fe5832a",
-      "price_days": 3229
+      "sec_sha256": "87c690ffa8ab8359f94a62f985a2dd9e4e9a2f9f396dc92c35cf87aa34dc5a72",
+      "price_sha256": "7338d2eeb66575b16d4407bba8f0a17133c999cbf543d4be1fee8803359215c0",
+      "price_days": 3250
     },
     "IFF": {
       "cik": 51253,
       "sic": 2860,
-      "sec_sha256": "7a9abcdaa0a3ccb7149d851a37cca209a6c386c1eb081d6f1ee2e0e01641e534",
-      "price_sha256": "aadbcc3e72b7933361905ddf33a605d091c95bfbd6d546f802603a168e46b028",
-      "price_days": 3229
+      "sec_sha256": "b851711cffac9c08bab1fb59d51f7185f6cd4a1f466a4b9cc78defad6bf00efa",
+      "price_sha256": "3568b7d5dbd4d82a6a9d4da1e7d03a73eb5d46494d925fe7cf9c0906c4b04365",
+      "price_days": 3250
     },
     "BALL": {
       "cik": 9389,
       "sic": 3411,
-      "sec_sha256": "75fe375c1c37418d1c4b81341fe67ef4e5c91b582b0accff37a6dcae05cd37a8",
-      "price_sha256": "127fe7a0cf9f8f40e768c56f440f1551aad5937884647bd04b2bc69c3ff9de5a",
-      "price_days": 3229
+      "sec_sha256": "2f05c914613781de32f880389dc92eb1e3ee9421a716a29b49ce44ad781b04e4",
+      "price_sha256": "e3fe4528f97604e4365954962cf7a79a4317fbdb61f87f3ce55163b579c034f9",
+      "price_days": 3250
     },
     "AMCR": {
       "cik": 1748790,
       "sic": 3990,
-      "sec_sha256": "7542059b02b2a470e52127a273243f0f480885eacaa5c5033935d1b835e32c2f",
-      "price_sha256": "8fd2b0809b4ec90a779c4646855dbe098715a3446baa0dc762634bb0744e2d0a",
-      "price_days": 3229
+      "sec_sha256": "a417158eabc91330eac86336f6fc81d9c31e9880d4e7e6adc4e5280c653ca5f4",
+      "price_sha256": "c741e8d1acab3d69086d0dd7861ba9eaf79dada9d6e2edfb5e78494f0656a028",
+      "price_days": 3250
     },
     "RS": {
       "cik": 861884,
       "sic": 5051,
       "sec_sha256": "a91cfd20ebf8ec6fed31fbbbaf66dd36106965b0b33497dfac01baf2559889c9",
-      "price_sha256": "7ddedfc0c30eb61ee39ef7207a5d92f9e75a1497fac3569ab550796b06d2637d",
-      "price_days": 3229
+      "price_sha256": "1a29b3f393c372122b955f732a10966969081060110d14c407fc953cfcf82290",
+      "price_days": 3250
     },
     "APA": {
       "cik": 1841666,
       "sic": 1311,
-      "sec_sha256": "8412d6f4a709414b9d4630e6f969080aa608f9baf5f409fc296cbe071b1b7772",
-      "price_sha256": "0e4aae661424d88d8d2ade56b1364c29afb75958c83145e04e21d0c73a7a8847",
-      "price_days": 3229
+      "sec_sha256": "edbdd61cba1d64adb82269d6e2a1851b9261f1c1108f2ee69d381bd698aa81ca",
+      "price_sha256": "6631c34f5abc3e3a0f9b04b645227f1be466394381ba7d6c17834155f21ea41e",
+      "price_days": 3250
     },
     "CTRA": {
       "error": "ticker not in SEC mapping"
@@ -2260,58 +2260,58 @@
     "FANG": {
       "cik": 1539838,
       "sic": 1311,
-      "sec_sha256": "a64bad1abbe376b56b551d59104f8e7c88873a3e1f8b7f4433e88115d5efc999",
-      "price_sha256": "68dd045b1d5e37a6f957799ad286951eb953a8fcbc66e320e6d21f999d4bdb13",
-      "price_days": 3229
+      "sec_sha256": "c879b269a1a2e3efc3e97bc4b34537ac9fa5bb7656839cd6f32989d3a3e16ab2",
+      "price_sha256": "379d96e27d459429c1ede53a59553d37589a99ced28136506156084b36b448ea",
+      "price_days": 3250
     },
     "EQT": {
       "cik": 33213,
       "sic": 1311,
       "sec_sha256": "b06f02151b263f2dca8ae6592eeafb378661ae79358f5d12328608edc7e91985",
-      "price_sha256": "88e3b806a89f533f96bd8922192e1064c4f4b95271f2e538b04f0c8c5e160a9d",
-      "price_days": 3229
+      "price_sha256": "b8807be26373afb3c2fc45fe0c7308c2cac9029614ee4447318e7e921d02d99a",
+      "price_days": 3250
     },
     "OKE": {
       "cik": 1039684,
       "sic": 4923,
       "sec_sha256": "d6d8401ab409287ad60d8a7ffe810a62c058121784a2146f45d627505d0e57ba",
-      "price_sha256": "4d4fec4c0f8d6229a8a3b314191c91f798a62130553e754f3dfc91311ea1592c",
-      "price_days": 3229
+      "price_sha256": "43b43aba49412cbc40910eb0dbf5b4a64a0c61a7bfa75a04bb98b53cdd48604e",
+      "price_days": 3250
     },
     "KMI": {
       "cik": 1506307,
       "sic": 4922,
       "sec_sha256": "5ed99f3559ea50200ac7c0d1302ee5e42c8e16a47be5839802df893577f475f3",
-      "price_sha256": "77e06be174baef213bf93132115f228faf2afe278280839106d18af4c101f09e",
-      "price_days": 3229
+      "price_sha256": "13db7ee5fa55db28ff7b0642ddc9cf0f2e9831afc827e1dbf968ebf48e7ce74e",
+      "price_days": 3250
     },
     "WMB": {
       "cik": 107263,
       "sic": 4922,
       "sec_sha256": "a38b0b57b26ca66457650d6dd0aa6206cf92e4ccf57396303e4769f04f710a67",
-      "price_sha256": "0010d9a3ff90ccfa012a88bebc604382d095d120d41a10c23806f0a36161ed19",
-      "price_days": 3229
+      "price_sha256": "49579ecd61f84e5d88e7ad1165f3dae40b3f7dec601dff9814296032f6746547",
+      "price_days": 3250
     },
     "TRGP": {
       "cik": 1389170,
       "sic": 4922,
-      "sec_sha256": "7ab92281f74d9e9749a48348565ed1b2bd94ab5efa8aed92f91030f5a4f0437c",
-      "price_sha256": "d859248496f63d2c66e96026ff8edceb9bc83426726b7ee06a03e88777ffbc01",
-      "price_days": 3229
+      "sec_sha256": "7e9329408950ebe51686c98904cda86840452a14dd5c0954790748cd18aa1d4e",
+      "price_sha256": "d2c6f61a21d7baa51711f32cc73b2d06ee0a0d20eb4c6749214aeb0995e98aaf",
+      "price_days": 3250
     },
     "FOXA": {
       "cik": 1754301,
       "sic": 4833,
-      "sec_sha256": "1d6910cbc4bde8adcadff41e132fa51c8e319863e855410900fb9fc67f50c451",
-      "price_sha256": "e8d15a9e9add14e6ee61b776beeaf3f203933f672a9fbe7cbc6f6e20042f098e",
-      "price_days": 1924
+      "sec_sha256": "b7642e9635c53c3956992b620e19be8393d79e7e7b74d8b4ee71a12ab051797d",
+      "price_sha256": "89dc1c318af0a5bb19f63bc22b8bb80875afd0a383f8b0c1943c1082085bb144",
+      "price_days": 1945
     },
     "NWSA": {
       "cik": 1564708,
       "sic": 2711,
-      "sec_sha256": "a93a5df01fd389bf264e65b6651d42b3e49e6549f68d79e6d37c7670e2dd4952",
-      "price_sha256": "61cd4bc1d5946d8e66dba7032a0f62fdbc5a2a67e131b59c38ac1888630fd1bd",
-      "price_days": 3229
+      "sec_sha256": "81055c4a271aa44e32c168a8a192bf36523370e4128d0c8805420488dfe194be",
+      "price_sha256": "dda5909913027d8220d9b6d868c50df030989acf8ddbc5ba2d773473ad4fa2d7",
+      "price_days": 3250
     },
     "WBD": {
       "error": "ticker not in SEC mapping"
@@ -2320,22 +2320,22 @@
       "cik": 29989,
       "sic": 7311,
       "sec_sha256": "51cefbf639f8e8453b2cb0a1304bd4f17a61e3d078407f7630386fa6ed08c3ce",
-      "price_sha256": "c2cce4f39e4466e4959356771f63ee2e6cbdba5855ff99a2c38a7e7561c146cf",
-      "price_days": 3229
+      "price_sha256": "318797dfac21a966aa1afeeda1582f995c7de29ce52da0b0112bf61944bef0e1",
+      "price_days": 3250
     },
     "LYV": {
       "cik": 1335258,
       "sic": 7900,
-      "sec_sha256": "1f79733d82bfb9f1e2b845e0b64b9f57bc5f5a3c73186879dfa6d23067a379db",
-      "price_sha256": "055b3a1102ac1a90394b95db21d4f439832c2e86860081ab000044f6153a8a47",
-      "price_days": 3229
+      "sec_sha256": "0562fdd0c89666b7854fe9f9cb7546158849b89470502f2259f3659f41e197c9",
+      "price_sha256": "9a5c12f7cd957b2b3cc22bc534ed83b3b5be6a6ed907d701496414283f61e899",
+      "price_days": 3250
     },
     "MTCH": {
       "cik": 891103,
       "sic": 7370,
       "sec_sha256": "27b375d231fb43a878a14bb04499f52c64a508aa44e82b51daef82c0ce165ef5",
-      "price_sha256": "101ad9444a3fe87efcb4d28a5783d1dd435f169c4ffe644207813e62f58df6c7",
-      "price_days": 3229
+      "price_sha256": "828a1740ab9473946da431f65251671dfe01ba288adb19fad77413fa7a88b0a0",
+      "price_days": 3250
     },
     "IPG": {
       "error": "ticker not in SEC mapping"
@@ -2343,7 +2343,7 @@
   },
   "risk_free": {
     "symbol": "^TNX",
-    "sha256": "4b138f0359e2e51e8b45671a68b4afbaedee8128b73d44b221d515364225113f",
-    "days": 3228
+    "sha256": "455e0f0ac713bc38fc3b4b6a907d59904b2ef15ce2aae674f42312cf7944a377",
+    "days": 3249
   }
 }
